@@ -20,6 +20,7 @@ export interface FilteredGroup extends GroupRecord {
   teams: TeamRecord[]
 }
 
+const strongTeamGroupType = 'strong-team'
 const defaultFilters = (): LineupFilters => ({
   creatorId: 'all',
   seasonId: 'all',
@@ -30,6 +31,8 @@ const defaultFilters = (): LineupFilters => ({
 })
 
 const normalize = (value: string) => value.trim().toLowerCase()
+const uniqueById = <T extends { id: string }>(items: T[]) => Array.from(new Map(items.map((item) => [item.id, item])).values())
+const isStrongTeam = (team: TeamRecord) => team.group.type === strongTeamGroupType
 
 const teamMatchesKeyword = (team: TeamRecord, keyword: string) => {
   const query = normalize(keyword)
@@ -58,34 +61,51 @@ const teamMatchesKeyword = (team: TeamRecord, keyword: string) => {
   return searchable.some((item) => normalize(item).includes(query))
 }
 
+const teamMatchesFilters = (team: TeamRecord, filters: LineupFilters, includeGroupFilter: boolean) => {
+  if (filters.creatorId !== 'all' && team.release.creatorId !== filters.creatorId) {
+    return false
+  }
+  if (filters.seasonId !== 'all' && team.release.seasonId !== filters.seasonId) {
+    return false
+  }
+  if (filters.releaseId !== 'all' && team.release.id !== filters.releaseId) {
+    return false
+  }
+  if (includeGroupFilter && filters.groupId !== 'all' && team.groupId !== filters.groupId) {
+    return false
+  }
+  if (filters.reviewOnly && team.needsReview.length === 0) {
+    return false
+  }
+  return teamMatchesKeyword(team, filters.keyword)
+}
+
 export const useLineupStore = defineStore('lineups', () => {
   const filters = reactive<LineupFilters>(defaultFilters())
 
+  const commonGroupRecords = computed(() => groupRecords.filter((group) => group.type !== strongTeamGroupType))
+  const strongTeamRecords = computed(() => teamRecords.filter(isStrongTeam))
+  const strongCreators = computed(() => uniqueById(strongTeamRecords.value.map((team) => team.creator)))
+  const strongSeasons = computed(() => uniqueById(strongTeamRecords.value.map((team) => team.season)))
+  const strongReleases = computed(() => uniqueById(strongTeamRecords.value.map((team) => team.release)))
+
   const filteredTeams = computed(() =>
     teamRecords.filter((team) => {
-      if (filters.creatorId !== 'all' && team.release.creatorId !== filters.creatorId) {
+      if (isStrongTeam(team)) {
         return false
       }
-      if (filters.seasonId !== 'all' && team.release.seasonId !== filters.seasonId) {
-        return false
-      }
-      if (filters.releaseId !== 'all' && team.release.id !== filters.releaseId) {
-        return false
-      }
-      if (filters.groupId !== 'all' && team.groupId !== filters.groupId) {
-        return false
-      }
-      if (filters.reviewOnly && team.needsReview.length === 0) {
-        return false
-      }
-      return teamMatchesKeyword(team, filters.keyword)
+      return teamMatchesFilters(team, filters, true)
     }),
+  )
+
+  const filteredStrongTeams = computed(() =>
+    strongTeamRecords.value.filter((team) => teamMatchesFilters(team, filters, false)),
   )
 
   const filteredGroups = computed<FilteredGroup[]>(() => {
     const visibleIds = new Set(filteredTeams.value.map((team) => team.id))
 
-    return groupRecords
+    return commonGroupRecords.value
       .map((group) => ({
         ...group,
         teams: group.teams.filter((team) => visibleIds.has(team.id)),
@@ -104,10 +124,16 @@ export const useLineupStore = defineStore('lineups', () => {
     seasons,
     releases,
     groupRecords,
+    commonGroupRecords,
+    strongTeamRecords,
+    strongCreators,
+    strongSeasons,
+    strongReleases,
     teamRecords,
     filters,
     filteredGroups,
     filteredTeams,
+    filteredStrongTeams,
     totalReviewTeams,
     findTeamById,
     resetFilters,

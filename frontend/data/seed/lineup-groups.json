@@ -88,5 +88,14 @@
     "title": "懒人七八队选择",
     "sortOrder": 22,
     "summary": "懒人送武勋队伍选择，按图中绿色分区初录。"
+  },
+  {
+    "id": "grp-keaidiao-s15-chibi-route-7-strong",
+    "releaseId": "rel-keaidiao-s15-chibi-route-7",
+    "type": "strong-team",
+    "planName": "强队路线",
+    "title": "S15赤壁惊涛强队路线7.0",
+    "sortOrder": 100,
+    "summary": "内部强队集合，仅用于数据关联；强队页按队伍卡片平铺展示。"
   }
 ]

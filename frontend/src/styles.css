@@ -366,6 +366,41 @@ dd {
   gap: 10px;
 }
 
+.strong-team-list {
+  align-items: stretch;
+}
+
+.strong-overview__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  color: #687782;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.strong-overview__meta a {
+  color: #0d5c63;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.strong-overview__avatar {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border: 1px solid #9fc3c8;
+  border-radius: 50%;
+  background: #e9f4f3;
+  color: #0d5c63;
+  font-size: 12px;
+  font-weight: 850;
+  line-height: 1;
+}
+
 .team-card,
 .detail-section,
 .detail-hero {
@@ -731,49 +766,6 @@ dd {
   line-height: 1.7;
 }
 
-.strong-page {
-  display: grid;
-  gap: 16px;
-  min-height: calc(100vh - var(--top-nav-height));
-  background: #f4f6f8;
-  padding: 20px;
-}
-
-.strong-page__header,
-.strong-page__empty {
-  border: 1px solid #d9e0e6;
-  border-radius: 8px;
-  background: #ffffff;
-}
-
-.strong-page__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 88px;
-  padding: 18px;
-}
-
-.strong-page__header p {
-  color: #687782;
-  font-size: 13px;
-  font-weight: 650;
-}
-
-.strong-page__header h1 {
-  margin-top: 4px;
-  color: #111820;
-  font-size: 28px;
-  line-height: 1.1;
-}
-
-.strong-page__empty {
-  display: grid;
-  min-height: 280px;
-  place-items: center;
-  padding: 18px;
-}
-
 @media (max-width: 980px) {
   .app-top-nav {
     padding: 0 14px;
@@ -816,8 +808,7 @@ dd {
   }
 
   .content-panel,
-  .detail-shell,
-  .strong-page {
+  .detail-shell {
     padding: 14px;
   }
 
@@ -861,6 +852,12 @@ dd {
 
   .group-section__header p {
     text-align: left;
+  }
+
+  .strong-overview__meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
   }
 
   .lineup-table {

@@ -138,7 +138,7 @@ const summary = computed(() => ({
             <span>方案组</span>
             <el-select v-model="store.filters.groupId" size="large">
               <el-option label="全部方案组" value="all" />
-              <el-option v-for="group in store.groupRecords" :key="group.id" :label="group.title" :value="group.id" />
+              <el-option v-for="group in store.commonGroupRecords" :key="group.id" :label="group.title" :value="group.id" />
             </el-select>
           </label>
 

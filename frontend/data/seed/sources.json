@@ -31,5 +31,16 @@
     "capturedAt": "2026-06-21",
     "extractionMethod": "vision-manual-draft",
     "note": "从本地攻略图目视初录；原始链接待补。"
+  },
+  {
+    "id": "src-keaidiao-s15-chibi-route-7-image",
+    "creatorId": "keaidiao",
+    "type": "image",
+    "title": "三谋 S15 赤壁惊涛完整出队路线 7.0 最终版",
+    "sourceUrl": null,
+    "imagePath": "docs/line-pic/d5f842ca220a6d81844f38ee43fe1189345551781.png",
+    "capturedAt": "2026-06-21",
+    "extractionMethod": "vision-manual-draft",
+    "note": "从本地强队路线图目视初录；原始视频链接待补。"
   }
 ]

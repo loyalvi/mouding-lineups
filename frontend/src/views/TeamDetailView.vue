@@ -20,11 +20,14 @@ const team = computed(() => {
   const id = route.params.id
   return typeof id === 'string' ? store.findTeamById(id) : undefined
 })
+
+const backRoute = computed(() => ({ name: team.value?.group.type === 'strong-team' ? 'strong-teams' : 'teams' }))
+const detailContext = computed(() => (team.value?.group.type === 'strong-team' ? team.value.release.title : team.value?.group.title))
 </script>
 
 <template>
   <main class="detail-shell">
-    <RouterLink class="back-link" :to="{ name: 'teams' }">
+    <RouterLink class="back-link" :to="backRoute">
       <el-icon><ArrowLeft /></el-icon>
       返回列表
     </RouterLink>
@@ -34,7 +37,7 @@ const team = computed(() => {
     <article v-else class="detail-page">
       <header class="detail-hero">
         <div>
-          <p>{{ team.group.title }} / {{ team.formation }}</p>
+          <p>{{ detailContext }} / {{ team.formation }}</p>
           <h1>{{ team.name }}</h1>
         </div>
       </header>

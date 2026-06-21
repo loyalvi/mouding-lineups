@@ -9,7 +9,7 @@ const readDictionary = (name) => readJson(path.join('dictionaries', name))
 const seasons = readJson('seasons.json')
 const releases = readJson('releases.json')
 const groups = readJson('lineup-groups.json')
-const teams = readJson('teams.json')
+const teams = [...readJson('teams.json'), ...readJson('strong-teams.json')]
 const matchups = readJson('matchups.json')
 
 const dictionaries = {

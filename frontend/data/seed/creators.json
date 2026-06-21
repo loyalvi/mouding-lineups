@@ -22,5 +22,13 @@
     "platform": "unknown",
     "profileUrl": null,
     "note": "数据来自本地攻略图识别，主页链接待补。"
+  },
+  {
+    "id": "keaidiao",
+    "name": "可爱雕",
+    "displayName": "可爱雕",
+    "platform": "unknown",
+    "profileUrl": null,
+    "note": "数据来自本地强队路线图识别，主页链接待补。"
   }
 ]

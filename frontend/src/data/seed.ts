@@ -10,6 +10,7 @@ import matchupsRaw from '../../data/seed/matchups.json'
 import releasesRaw from '../../data/seed/releases.json'
 import seasonsRaw from '../../data/seed/seasons.json'
 import sourcesRaw from '../../data/seed/sources.json'
+import strongTeamsRaw from '../../data/seed/strong-teams.json'
 import teamsRaw from '../../data/seed/teams.json'
 import { itemPrimaryName, slotAllEquipmentTerms, slotMountTraits, slotStrategies } from '@/utils/lineup-display'
 import type {
@@ -33,7 +34,7 @@ export const seasons = seasonsRaw as Season[]
 export const sources = sourcesRaw as Source[]
 export const releases = releasesRaw as Release[]
 export const lineupGroups = groupsRaw as LineupGroup[]
-export const teams = teamsRaw as Team[]
+export const teams = [...(teamsRaw as Team[]), ...(strongTeamsRaw as Team[])]
 export const matchups = matchupsRaw as Matchup[]
 
 export const dictionaries: Record<DictionaryKind, DictionaryEntry[]> = {

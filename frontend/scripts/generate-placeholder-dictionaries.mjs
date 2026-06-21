@@ -10,7 +10,7 @@ const readJson = (name) => JSON.parse(fs.readFileSync(path.join(seedDir, name), 
 
 const releases = readJson('releases.json')
 const groups = readJson('lineup-groups.json')
-const teams = readJson('teams.json')
+const teams = [...readJson('teams.json'), ...readJson('strong-teams.json')]
 
 const releasesById = new Map(releases.map((item) => [item.id, item]))
 const groupsById = new Map(groups.map((item) => [item.id, item]))

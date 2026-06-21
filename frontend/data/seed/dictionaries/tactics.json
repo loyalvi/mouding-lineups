@@ -117,6 +117,15 @@
     "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
   },
   {
+    "id": "s15-mid-tactic-982ce743",
+    "seasonId": "s15-mid",
+    "name": "摧坚克难",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
     "id": "s15-mid-tactic-2f57c7bc",
     "seasonId": "s15-mid",
     "name": "挫锐折锋",
@@ -606,6 +615,15 @@
     "id": "s15-mid-tactic-975598d5",
     "seasonId": "s15-mid",
     "name": "蓄势待发",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-268690f7",
+    "seasonId": "s15-mid",
+    "name": "一计决胜",
     "aliases": [],
     "category": "placeholder",
     "icon": null,

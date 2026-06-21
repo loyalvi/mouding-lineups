@@ -1,0 +1,1738 @@
+[
+  {
+    "id": "team-keaidiao-route7-6-9-chaoge",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5+ 超哥",
+    "formation": "雁形阵",
+    "sortOrder": 1,
+    "tags": [
+      "6-9天",
+      "第一梯队",
+      "超哥"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "马援",
+        "tactics": [
+          "胜敌益强",
+          "践墨随敌"
+        ],
+        "attributePoints": "全武",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "摧坚克难",
+          "指点乾坤"
+        ],
+        "attributePoints": "速度第一，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "刘备",
+        "tactics": [
+          "折冲御侮",
+          "蹈锋饮血"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1火攻 2谋略 3治疗；图中标注不要缘分。"
+    },
+    "matchup": {
+      "raw": "怕秦甘延、怕孙陆陆；凑合能乱莽。",
+      "advantages": [
+        "乱莽环境"
+      ],
+      "disadvantages": [
+        "秦甘延",
+        "孙陆陆"
+      ]
+    },
+    "remark": "4红以上推荐，图中评为 6-9 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-sunlulu",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5+ 孙陆陆",
+    "formation": "雁形阵",
+    "sortOrder": 2,
+    "tags": [
+      "6-9天",
+      "第一梯队",
+      "孙陆陆"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": [
+          "拔刀相向",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "陆抗",
+        "tactics": [
+          "青囊急救",
+          "折冲御侮"
+        ],
+        "attributePoints": "+20速，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": [
+          "风助火势",
+          "御敌临前"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2火攻 3谋略；前期无缘分。"
+    },
+    "matchup": {
+      "raw": "怕 2 红及以上的司马懿，凑合能乱莽。",
+      "advantages": [
+        "常规中速队"
+      ],
+      "disadvantages": [
+        "2红及以上司马懿"
+      ]
+    },
+    "remark": "3红以上推荐，图中评为 6-9 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-qinganyan",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5 秦甘延",
+    "formation": "锥形阵",
+    "sortOrder": 3,
+    "tags": [
+      "6-9天",
+      "第一梯队",
+      "秦甘延"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "周泰",
+        "tactics": [
+          "横征暴敛",
+          "蹈锋饮血"
+        ],
+        "attributePoints": "全统",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "魏延",
+        "tactics": [
+          "胜敌益强",
+          "勇冠三军"
+        ],
+        "attributePoints": "全武",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "甘夫人",
+        "tactics": [
+          "瞋目横矛",
+          "战八方"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2火攻 3治疗；缘分：当阳血战-周泰。"
+    },
+    "matchup": {
+      "raw": "怕赤壁弓，不够稳定；但是赤壁弓现在少，无脑出周瑜环境会改善。",
+      "advantages": [
+        "周瑜减少后的环境"
+      ],
+      "disadvantages": [
+        "赤壁弓"
+      ]
+    },
+    "remark": "3红以上推荐，图中评为 6-9 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-shanbi-sima",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5 闪避司马懿",
+    "formation": "鱼鳞阵",
+    "sortOrder": 4,
+    "tags": [
+      "6-9天",
+      "第一梯队",
+      "司马懿"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "折冲御侮",
+          "调和阴阳"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "甘夫人",
+        "tactics": [
+          "金城汤池",
+          "步步为营"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "司马懿",
+        "tactics": [
+          "未雨绸缪",
+          "潜龙在渊"
+        ],
+        "attributePoints": "+20速，全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2抵御 3谋略；缘分可给当阳血战-司马懿。"
+    },
+    "matchup": {
+      "raw": "走位选手再用，只打枪弓；图中提示不要拿来乱撞。",
+      "advantages": [
+        "枪弓"
+      ],
+      "disadvantages": [
+        "乱撞环境"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为 6-9 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-zuoganjian",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5 左甘坚",
+    "formation": "鱼鳞阵",
+    "sortOrder": 5,
+    "tags": [
+      "6-9天",
+      "第一梯队",
+      "左甘坚"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "左慈",
+        "tactics": [
+          "折冲御侮",
+          "金城汤池"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "孙坚",
+        "tactics": [
+          "拔刀相向",
+          "斩将夺旗"
+        ],
+        "attributePoints": "全武",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "甘夫人",
+        "tactics": [
+          "明其虚实",
+          "青囊急救"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2谋略 3治疗；缘分：当阳血战-孙坚。"
+    },
+    "matchup": {
+      "raw": "怕皇太尉、怕陆逊、怕秦甘延。",
+      "advantages": [
+        "中速队"
+      ],
+      "disadvantages": [
+        "皇太尉",
+        "陆逊",
+        "秦甘延"
+      ]
+    },
+    "remark": "3红以上推荐，图中评为 6-9 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-huangtaiwei",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5- 皇太尉",
+    "formation": "雁形阵",
+    "sortOrder": 6,
+    "tags": [
+      "6-9天",
+      "第二梯队",
+      "皇太尉"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": [
+          "未雨绸缪",
+          "潜龙在渊"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "皇甫嵩",
+        "tactics": [
+          "屹然不动",
+          "忘私相助"
+        ],
+        "attributePoints": "全统",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": [
+          "金城汤池",
+          "步步为营"
+        ],
+        "attributePoints": "全统",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1抵御 2主动 3谋略；图中标注一直没缘分。"
+    },
+    "matchup": {
+      "raw": "泰甘延的亲爹、周瑜的严父、陆逊的平辈儿。",
+      "advantages": [
+        "秦甘延",
+        "周瑜"
+      ],
+      "disadvantages": [
+        "陆逊"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为 6-9 天第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-caopei-sima",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.5- 曹丕司马",
+    "formation": "雁形阵",
+    "sortOrder": 7,
+    "tags": [
+      "6-9天",
+      "第二梯队",
+      "司马懿"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": [
+          "未雨绸缪",
+          "潜龙在渊"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "曹丕",
+        "tactics": [
+          "折冲御侮",
+          "践墨随敌"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": [
+          "步步为营",
+          "屹然不动"
+        ],
+        "attributePoints": "180速，其余统",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1抵御 2主动 3谋略；图中标注一直没缘分。"
+    },
+    "matchup": {
+      "raw": "切记打到 2 万兵就撤，真就兵损高。",
+      "advantages": [
+        "低损收割"
+      ],
+      "disadvantages": [
+        "持续高兵损"
+      ]
+    },
+    "remark": "3红以上推荐，图中评为 6-9 天第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-sunxiaolu",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.8 孙小鹿",
+    "formation": "雁形阵",
+    "sortOrder": 8,
+    "tags": [
+      "6-9天",
+      "第二梯队",
+      "孙小鹿"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": [
+          "明其虚实",
+          "拔刀相向"
+        ],
+        "attributePoints": "+25速，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "小乔",
+        "tactics": [
+          "御敌临前",
+          "折冲御侮"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": [
+          "风助火势",
+          "巧利天灾"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2火攻 3谋略；首发期暂无缘分。"
+    },
+    "matchup": {
+      "raw": "二批次及之后不好用，太多司马懿。",
+      "advantages": [
+        "首发期"
+      ],
+      "disadvantages": [
+        "司马懿"
+      ]
+    },
+    "remark": "全红度推荐，图中评为 6-9 天第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-dangyang-xinhuo",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.8 当阳薪火",
+    "formation": "雁形阵",
+    "sortOrder": 9,
+    "tags": [
+      "6-9天",
+      "第二梯队",
+      "当阳薪火"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "姜维",
+        "tactics": [
+          "胜敌益强",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "折冲御侮",
+          "践墨随敌"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "刘备",
+        "tactics": [
+          "步步为营",
+          "恩威并行"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2谋略 3治疗；缘分：当阳血战-姜维。"
+    },
+    "matchup": {
+      "raw": "只要不碰满红周瑜就行，怕曹丕版司马懿，尽量避开盾兵。",
+      "advantages": [
+        "非满红周瑜环境"
+      ],
+      "disadvantages": [
+        "满红周瑜",
+        "曹丕司马懿",
+        "盾兵"
+      ]
+    },
+    "remark": "图中评为 6-9 天第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-6-9-targeted-chibi-gong",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "6-9天 T0.8 被针对的赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 10,
+    "tags": [
+      "6-9天",
+      "第二梯队",
+      "赤壁弓"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "SP周瑜",
+        "tactics": [
+          "胜敌益强",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": [
+          "折冲御侮",
+          "睿虑合图"
+        ],
+        "attributePoints": "统率最低，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "诸葛亮",
+        "tactics": [
+          "践墨随敌",
+          "机变无穷"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1必中 2火攻 3谋略；缘分：前期-当阳血战-SP周瑜。"
+    },
+    "matchup": {
+      "raw": "除非纯粹红压，否则就是这个评级。",
+      "advantages": [
+        "红度压制"
+      ],
+      "disadvantages": [
+        "针对环境"
+      ]
+    },
+    "remark": "图中评为 6-9 天第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-9-13-chibi-gong",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "9-13天 T0.3- 赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 11,
+    "tags": [
+      "9-13天",
+      "第一梯队",
+      "赤壁弓"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "SP周瑜",
+        "tactics": [
+          "胜敌益强",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": [
+          "折冲御侮",
+          "睿虑合图"
+        ],
+        "attributePoints": "统率最低，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "诸葛亮",
+        "tactics": [
+          "践墨随敌",
+          "机变无穷"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1必中 2火攻 3谋略；缘分：赤壁焚江-诸葛亮。"
+    },
+    "matchup": {
+      "raw": "高满红非世界杯直接出，只能打红压。",
+      "advantages": [
+        "红度压制"
+      ],
+      "disadvantages": [
+        "同红针对"
+      ]
+    },
+    "remark": "图中评为 9-13 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-9-13-badao-luxun",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "9-13天 T0.5 拔刀陆逊",
+    "formation": "雁形阵",
+    "sortOrder": 12,
+    "tags": [
+      "9-13天",
+      "第一梯队",
+      "陆逊"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": [
+          "拔刀相向",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "陆抗",
+        "tactics": [
+          "青囊急救",
+          "折冲御侮"
+        ],
+        "attributePoints": "+20速，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": [
+          "风助火势",
+          "御敌临前"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2火攻 3谋略；缘分自动生效。"
+    },
+    "matchup": {
+      "raw": "怕孙小陆，好打各种司马懿，有缘分地位提升。",
+      "advantages": [
+        "司马懿"
+      ],
+      "disadvantages": [
+        "孙小陆"
+      ]
+    },
+    "remark": "中红推荐，图中评为 9-13 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-9-13-sunzhoulu",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "9-13天 T0.5- 孙周陆",
+    "formation": "锥形阵",
+    "sortOrder": 13,
+    "tags": [
+      "9-13天",
+      "第一梯队",
+      "孙周陆"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "孙权",
+        "tactics": [
+          "风助火势",
+          "巧利天灾"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "SP周瑜",
+        "tactics": [
+          "折冲御侮",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "陆逊",
+        "tactics": [
+          "江东燎原",
+          "践墨随敌"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1必中 2主动 3谋略；三人天生缘分。"
+    },
+    "matchup": {
+      "raw": "偷环境阵容，赤壁弓少的区里直接出，赤壁弓多千万别玩。",
+      "advantages": [
+        "赤壁弓少的区"
+      ],
+      "disadvantages": [
+        "赤壁弓多的区"
+      ]
+    },
+    "remark": "中红推荐，图中评为 9-13 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-9-13-huangtaiwei",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "9-13天 T0.5- 皇太尉",
+    "formation": "雁形阵",
+    "sortOrder": 14,
+    "tags": [
+      "9-13天",
+      "第一梯队",
+      "皇太尉"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": [
+          "未雨绸缪",
+          "潜龙在渊"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "皇甫嵩",
+        "tactics": [
+          "屹然不动",
+          "忘私相助"
+        ],
+        "attributePoints": "全统",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": [
+          "金城汤池",
+          "步步为营"
+        ],
+        "attributePoints": "全统",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1抵御 2主动 3谋略；图中标注一直没缘分。"
+    },
+    "matchup": {
+      "raw": "泰甘延的亲爹、周瑜的严父、陆逊的平辈儿。",
+      "advantages": [
+        "秦甘延",
+        "周瑜"
+      ],
+      "disadvantages": [
+        "陆逊"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为 9-13 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-9-13-sunxiaolu",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "9-13天 T0.5- 孙小鹿",
+    "formation": "雁形阵",
+    "sortOrder": 15,
+    "tags": [
+      "9-13天",
+      "第一梯队",
+      "孙小鹿"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": [
+          "明其虚实",
+          "拔刀相向"
+        ],
+        "attributePoints": "+25速，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "小乔",
+        "tactics": [
+          "御敌临前",
+          "折冲御侮"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": [
+          "风助火势",
+          "巧利天灾"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2火攻 3谋略；天生陆逊孙权缘分。"
+    },
+    "matchup": {
+      "raw": "9-13 天因为两种周瑜，环境变好了一些。",
+      "advantages": [
+        "周瑜环境分散"
+      ],
+      "disadvantages": [
+        "司马懿"
+      ]
+    },
+    "remark": "全红度推荐，图中评为 9-13 天第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-9-13-shanbi-sima",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "9-13天 T0.5- 闪避司马",
+    "formation": "鱼鳞阵",
+    "sortOrder": 16,
+    "tags": [
+      "9-13天",
+      "第二梯队",
+      "司马懿"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "折冲御侮",
+          "调和阴阳"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "甘夫人",
+        "tactics": [
+          "金城汤池",
+          "步步为营"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "司马懿",
+        "tactics": [
+          "未雨绸缪",
+          "潜龙在渊"
+        ],
+        "attributePoints": "+20速，全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2抵御 3谋略；缘分可给当阳血战-司马懿。"
+    },
+    "matchup": {
+      "raw": "有缘分后不好抓了，打不过陆抗，而且遍地皇太尉。",
+      "advantages": [
+        "部分枪弓"
+      ],
+      "disadvantages": [
+        "陆抗",
+        "皇太尉"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为 9-13 天第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-weifeng-liaoqi",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.5+ 魏锋辽骑",
+    "formation": "鱼鳞阵",
+    "sortOrder": 17,
+    "tags": [
+      "第13天后",
+      "第一梯队",
+      "魏锋辽骑"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "张辽",
+        "tactics": [
+          "勇冠三军",
+          "缮甲历兵"
+        ],
+        "attributePoints": "222统，其余全武",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "曹操",
+        "tactics": [
+          "瞋目横矛",
+          "百战不殆"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "影·折冲",
+          "魏锋逆流"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2连击 3兵刃；缘分：乌林背水-SP诸葛亮。"
+    },
+    "matchup": {
+      "raw": "小泥头车，怕皇太尉；2红可玩，别碰太红的 SP 周瑜。",
+      "advantages": [
+        "非高红SP周瑜"
+      ],
+      "disadvantages": [
+        "皇太尉",
+        "高红SP周瑜"
+      ]
+    },
+    "remark": "高满红推荐，图中评为第 13 天后第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-zuotianjian",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.8+ 左田坚",
+    "formation": "箕形阵",
+    "sortOrder": 18,
+    "tags": [
+      "第13天后",
+      "第一梯队",
+      "左田坚"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "左慈",
+        "tactics": [
+          "折冲御侮",
+          "践墨随敌"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "田丰",
+        "tactics": [
+          "运筹帷幄",
+          "一计决胜"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "孙坚",
+        "tactics": [
+          "拔刀相向",
+          "斩将夺旗"
+        ],
+        "attributePoints": "速度低于田丰60点",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2忘了 3忘了；图中缘分标注一直没缘分。"
+    },
+    "matchup": {
+      "raw": "因为陆逊少了，所以孙坚才能出来，记住拔刀孙坚不稳定。",
+      "advantages": [
+        "陆逊减少后的环境"
+      ],
+      "disadvantages": [
+        "拔刀孙坚方差"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为第 13 天后第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-caobiantai",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.8+ 曹卞太",
+    "formation": "方圆阵",
+    "sortOrder": 19,
+    "tags": [
+      "第13天后",
+      "第一梯队",
+      "曹卞太"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "曹操",
+        "tactics": [
+          "魏锋逆流",
+          "蹈锋饮血"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "卞夫人",
+        "tactics": [
+          "影·折冲",
+          "蓄势待发"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "太史慈",
+        "tactics": [
+          "万军辟易",
+          "潜龙在渊"
+        ],
+        "attributePoints": "全武",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1连击 2追击 3抵御；缘分：乌林背水-太史慈。"
+    },
+    "matchup": {
+      "raw": "小怕司马懿，怕反击，兵损高。",
+      "advantages": [
+        "常规慢速队"
+      ],
+      "disadvantages": [
+        "司马懿",
+        "反击队"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为第 13 天后第一梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-baibao-zhouyu",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.8 百爆周瑜",
+    "formation": "箕形阵",
+    "sortOrder": 20,
+    "tags": [
+      "第13天后",
+      "第二梯队",
+      "周瑜"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "诸葛瑾",
+        "tactics": [
+          "践墨随敌",
+          "蹈锋饮血"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "荀彧",
+        "tactics": [
+          "折冲御侮",
+          "狂风大作"
+        ],
+        "attributePoints": "智力第二",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "周瑜",
+        "tactics": [
+          "胜敌益强",
+          "机变无穷"
+        ],
+        "attributePoints": "智力第一，统率第一",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1火攻 2谋略 3治疗；缘分：赤壁焚江-荀彧。"
+    },
+    "matchup": {
+      "raw": "诸葛亚手机，主要活个情怀，也能用。",
+      "advantages": [
+        "情怀可用"
+      ],
+      "disadvantages": [
+        "高强度环境"
+      ]
+    },
+    "remark": "高满红推荐，图中评为第 13 天后第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-shanbi-sima",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.8 闪避司马",
+    "formation": "鱼鳞阵",
+    "sortOrder": 21,
+    "tags": [
+      "第13天后",
+      "第二梯队",
+      "司马懿"
+    ],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "折冲御侮",
+          "调和阴阳"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "甘夫人",
+        "tactics": [
+          "金城汤池",
+          "步步为营"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "司马懿",
+        "tactics": [
+          "未雨绸缪",
+          "潜龙在渊"
+        ],
+        "attributePoints": "+20速，全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2抵御 3谋略；缘分可给当阳血战-司马懿。"
+    },
+    "matchup": {
+      "raw": "有缘分后不好抓了，打不过陆抗，而且遍地皇太尉。",
+      "advantages": [
+        "部分枪弓"
+      ],
+      "disadvantages": [
+        "陆抗",
+        "皇太尉"
+      ]
+    },
+    "remark": "2红以上推荐，图中评为第 13 天后第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-sunxiaolu",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.8 孙小鹿",
+    "formation": "雁形阵",
+    "sortOrder": 22,
+    "tags": [
+      "第13天后",
+      "第二梯队",
+      "孙小鹿"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": [
+          "明其虚实",
+          "拔刀相向"
+        ],
+        "attributePoints": "+25速，其余全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "小乔",
+        "tactics": [
+          "御敌临前",
+          "折冲御侮"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": [
+          "风助火势",
+          "巧利天灾"
+        ],
+        "attributePoints": "全速",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1主动 2火攻 3谋略；天生陆逊孙权缘分。"
+    },
+    "matchup": {
+      "raw": "变回白板守门员，没那么厉害了，只打枪弓。",
+      "advantages": [
+        "枪弓"
+      ],
+      "disadvantages": [
+        "高红主力"
+      ]
+    },
+    "remark": "全红度推荐，图中评为第 13 天后第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  },
+  {
+    "id": "team-keaidiao-route7-after13-dangyang-xinhuo",
+    "groupId": "grp-keaidiao-s15-chibi-route-7-strong",
+    "name": "第13天后 T0.8 当阳薪火",
+    "formation": "雁形阵",
+    "sortOrder": 23,
+    "tags": [
+      "第13天后",
+      "第二梯队",
+      "当阳薪火"
+    ],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "姜维",
+        "tactics": [
+          "胜敌益强",
+          "明其虚实"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 2,
+        "general": "SP诸葛亮",
+        "tactics": [
+          "折冲御侮",
+          "践墨随敌"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      },
+      {
+        "position": 3,
+        "general": "刘备",
+        "tactics": [
+          "步步为营",
+          "恩威并行"
+        ],
+        "attributePoints": "全智",
+        "strategies": [
+          "待复核韬略一",
+          "待复核韬略二",
+          "待复核韬略三"
+        ]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：1规避 2谋略 3治疗；缘分：当阳血战-姜维。"
+    },
+    "matchup": {
+      "raw": "变回白板守门员。",
+      "advantages": [
+        "白板守门"
+      ],
+      "disadvantages": [
+        "高红主力"
+      ]
+    },
+    "remark": "全红度推荐，图中评为第 13 天后第二梯队。",
+    "confidence": "medium",
+    "needsReview": [
+      "强队图细字段待复核",
+      "装备和坐骑词条待补"
+    ]
+  }
+]
