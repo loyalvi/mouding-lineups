@@ -1,0 +1,1744 @@
+[
+  {
+    "id": "team-mojing-s15-mid-a-chibi-gong",
+    "groupId": "grp-mojing-s15-mid-a",
+    "name": "赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 1,
+    "slots": [
+      {
+        "position": 1,
+        "general": "周瑜",
+        "tactics": ["胜敌益强", "明其/惩前"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "夺计", "时利"],
+        "equipment": ["风华", "神射、意志", "异常马"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": ["折冲御侮", "睿虑合图"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "侦视", "敌谋"],
+        "equipment": ["磐石、完璧", "异常马", "游龙马"]
+      },
+      {
+        "position": 3,
+        "general": "诸葛亮",
+        "tactics": ["蹈锋/机变", "践墨随敌"],
+        "attributePoints": "全智",
+        "strategy": ["隆中对", "时利", "气临"],
+        "equipment": ["完璧、天机", "神射、意志", "异常马"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：老诸葛亮上赤壁焚江缘分\n1.火攻+谋略+抵御\n2.必中（规避多）+谋略+抵御"
+    },
+    "matchup": "提速版伤害快，连穿强\n被憋尿弓、规避司马懿克制",
+    "remark": "明其方差大，想稳定可用惩前毖后\n高满红泥头车\n明显高于其他队伍一个档次",
+    "confidence": "medium",
+    "needsReview": ["周瑜第二战法缩写", "诸葛亮第一战法缩写"]
+  },
+  {
+    "id": "team-mojing-s15-mid-a-huangma",
+    "groupId": "grp-mojing-s15-mid-a",
+    "name": "皇马",
+    "formation": "雁形阵",
+    "sortOrder": 2,
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "潜龙在渊"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "鬼谋", "奇智"],
+        "equipment": ["远虑、先御", "灵心、锐目"]
+      },
+      {
+        "position": 2,
+        "general": "郝昭",
+        "tactics": ["步步为营", "金城汤池"],
+        "attributePoints": "全统",
+        "strategy": ["金书", "兵令", "大破"],
+        "equipment": ["完璧、先御", "游龙"]
+      },
+      {
+        "position": 3,
+        "general": "皇甫嵩",
+        "tactics": ["屹然不动", "忘私相助"],
+        "attributePoints": "全统",
+        "strategy": ["金书", "兵令", "敌谋"],
+        "equipment": ["先御", "游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：暂无\n部件：抵御+谋略+主动"
+    },
+    "matchup": "劣sp周瑜，优势憋尿弓，魏延、典韦、赵云周泰等规避体系\n与孙陆陆拼脸，小优天灾版",
+    "remark": "因为不太吃战法，是优秀的共存队伍，总体战斗力有限",
+    "confidence": "high",
+    "needsReview": []
+  },
+  {
+    "id": "team-mojing-s15-mid-a-yulin-dianwei",
+    "groupId": "grp-mojing-s15-mid-a",
+    "name": "鱼鳞阵典韦",
+    "formation": "鱼鳞阵",
+    "sortOrder": 3,
+    "slots": [
+      {
+        "position": 1,
+        "general": "典韦",
+        "tactics": ["勇冠三军", "万夫莫当"],
+        "attributePoints": "一统全武",
+        "strategy": ["金书折武", "武锋", "集气"],
+        "equipment": ["完璧、先御"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛亮",
+        "tactics": ["影·折冲", "百战/舍生"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "先勇", "敌谋"],
+        "equipment": ["先御", "游龙"]
+      },
+      {
+        "position": 3,
+        "general": "曹操",
+        "tactics": ["瞋目横矛", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategy": ["金书下卷", "武烈", "敌勇"],
+        "equipment": ["专属、先御", "游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：诸葛亮上乌林背水缘分\n两天后多一个改缘，前期可不用\n百战版部件：规避+谋略+连击\n舍生版部件：连击+谋略+规避"
+    },
+    "matchup": "大优孙陆陆、憋尿弓，孙坚\n同高红小劣sp周瑜，大劣司马懿",
+    "remark": "适合典韦3红以上，\n对方sp周瑜红度越低胜率越高，\n同满红sp周瑜优势大\n同中红典韦优势大",
+    "confidence": "medium",
+    "needsReview": ["典韦加点原文", "诸葛亮第一战法是否为影·折冲"]
+  },
+  {
+    "id": "team-mojing-s15-mid-a-sun-lu-lu",
+    "groupId": "grp-mojing-s15-mid-a",
+    "name": "孙陆陆",
+    "formation": "雁形阵",
+    "sortOrder": 4,
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": ["江东燎原", "拔刀相向"],
+        "attributePoints": "全智",
+        "strategy": ["焚营", "励心", "鬼谋"],
+        "equipment": ["意志、完璧", "渡火、灵光"]
+      },
+      {
+        "position": 2,
+        "general": "陆抗",
+        "tactics": ["横征暴敛", "青囊急救"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "敌谋", "励心"],
+        "equipment": ["先御", "渡火"]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": ["风助火势", "御敌/天灾"],
+        "attributePoints": "全先",
+        "strategy": ["东观汉记", "机动", "励心"],
+        "equipment": ["腾霄", "疾驰神速"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：暂无\n部件：主动+谋略+治疗"
+    },
+    "matchup": "小优孙小陆，\n小劣sp周瑜，\n大劣天灾控制",
+    "remark": "陆逊带意志，可提高对抗憋尿的胜率\n不建议卷天灾，用御敌\n队伍越多天灾性价比越低",
+    "confidence": "medium",
+    "needsReview": ["对抗关系中的“孙小陆”是否为原文"]
+  },
+  {
+    "id": "team-mojing-s15-mid-b-sun-lu-zhou",
+    "groupId": "grp-mojing-s15-mid-b",
+    "name": "孙陆周",
+    "formation": "锥形阵",
+    "sortOrder": 1,
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": ["践墨/江东", "拔刀相向"],
+        "attributePoints": "全智",
+        "strategy": ["焚营", "励心", "鬼谋"],
+        "equipment": ["集智、意志", "渡火、灵光"]
+      },
+      {
+        "position": 2,
+        "general": "周瑜",
+        "tactics": ["影·折冲", "明其虚实"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "夺计", "时利"],
+        "equipment": ["风华", "神射、意志", "异常马"]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": ["风助火势", "巧利天灾（1级）"],
+        "attributePoints": "全先",
+        "strategy": ["东观汉记", "机动", "励心"],
+        "equipment": ["集智、腾霄", "疾驰神速"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：自带\n部件：主动+谋略+治疗"
+    },
+    "matchup": "小劣sp周瑜",
+    "remark": "陆逊带集智，可提高对抗典韦的胜率\n陆逊带意志，可提高对抗憋尿的胜率",
+    "confidence": "medium",
+    "needsReview": ["陆逊第一战法缩写"]
+  },
+  {
+    "id": "team-mojing-s15-mid-b-huangma",
+    "groupId": "grp-mojing-s15-mid-b",
+    "name": "皇马",
+    "formation": "雁形阵",
+    "sortOrder": 2,
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "潜龙在渊"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "鬼谋", "奇智"],
+        "equipment": ["远虑、先御", "灵心、锐目"]
+      },
+      {
+        "position": 2,
+        "general": "郝昭",
+        "tactics": ["步步为营", "金城汤池"],
+        "attributePoints": "全统",
+        "strategy": ["金书", "兵令", "大破"],
+        "equipment": ["完璧、先御", "游龙"]
+      },
+      {
+        "position": 3,
+        "general": "皇甫嵩",
+        "tactics": ["屹然不动", "忘私相助"],
+        "attributePoints": "全统",
+        "strategy": ["金书", "兵令", "敌谋"],
+        "equipment": ["先御", "游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：暂无\n部件：抵御+谋略+主动"
+    },
+    "matchup": "劣sp周瑜，优势憋尿弓，魏延、典韦、赵云周泰等规避体系\n与孙陆陆拼脸，小优天灾版",
+    "remark": "因为不太吃战法，是优秀的共存队伍，总体战斗力有限",
+    "confidence": "high",
+    "needsReview": []
+  },
+  {
+    "id": "team-mojing-s15-mid-b-yulin-dianwei",
+    "groupId": "grp-mojing-s15-mid-b",
+    "name": "鱼鳞阵典韦",
+    "formation": "鱼鳞阵",
+    "sortOrder": 3,
+    "slots": [
+      {
+        "position": 1,
+        "general": "典韦",
+        "tactics": ["勇冠三军", "万夫莫当"],
+        "attributePoints": "一统全武",
+        "strategy": ["金书折武", "武锋", "集气"],
+        "equipment": ["完璧、先御"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛亮",
+        "tactics": ["折冲御侮", "百战/舍生"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "先勇", "敌谋"],
+        "equipment": ["先御", "游龙"]
+      },
+      {
+        "position": 3,
+        "general": "曹操",
+        "tactics": ["瞋目横矛", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategy": ["金书下卷", "武烈", "敌勇"],
+        "equipment": ["专属、先御", "游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：诸葛亮上乌林背水缘分\n百战版部件：规避+谋略+连击\n舍生版部件：连击+谋略+规避"
+    },
+    "matchup": "大优孙陆陆、憋尿弓，孙坚\n同高红小劣sp周瑜，大劣司马懿",
+    "remark": "适合典韦3红以上，\n对方sp周瑜红度越低胜率越高，\n同满红sp周瑜优势大\n同中红典韦优势大",
+    "confidence": "medium",
+    "needsReview": ["典韦加点原文"]
+  },
+  {
+    "id": "team-mojing-s15-mid-b-baibao-zhouyu",
+    "groupId": "grp-mojing-s15-mid-b",
+    "name": "百爆周瑜",
+    "formation": "箕形阵",
+    "sortOrder": 4,
+    "slots": [
+      {
+        "position": 1,
+        "general": "诸葛瑾",
+        "tactics": ["蹈锋饮血", "断敌/践墨"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "气临", "互势"],
+        "equipment": ["完璧", "渡火马"]
+      },
+      {
+        "position": 2,
+        "general": "周瑜",
+        "tactics": ["胜敌益强", "机变无穷"],
+        "attributePoints": "队内1智 / 全智",
+        "strategy": ["金书", "时利", "夺计"],
+        "equipment": ["风华、先御", "渡火马"]
+      },
+      {
+        "position": 3,
+        "general": "荀彧",
+        "tactics": ["避其锐气", "狂风大作"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "侦视", "宣智"],
+        "equipment": ["先御、磐石", "渡火马"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：荀彧上赤壁焚江缘分\n两天后多一个改缘，前期可不用\n部件：火攻+谋略+抵御"
+    },
+    "matchup": "大劣sp周瑜与规避体系\n大优孙陆陆，皇马",
+    "remark": "用不用践墨看自己的选择\n陆逊与诸葛瑾二选一\n适合老周瑜满红高品",
+    "confidence": "medium",
+    "needsReview": ["诸葛瑾第二战法缩写", "周瑜加点原文", "荀彧缘分原文"]
+  },
+  {
+    "id": "team-mojing-s15-mid-special-chibi-gong",
+    "groupId": "grp-mojing-s15-mid-special",
+    "name": "赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 1,
+    "slots": [
+      {
+        "position": 1,
+        "general": "周瑜",
+        "tactics": ["胜敌益强", "明其/惩前"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "夺计", "时利"],
+        "equipment": ["风华", "神射、意志", "异常马"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": ["折冲御侮", "睿虑合图"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "侦视", "敌谋"],
+        "equipment": ["磐石、完璧", "异常马", "游龙马"]
+      },
+      {
+        "position": 3,
+        "general": "诸葛亮",
+        "tactics": ["机变无穷", "践墨随敌"],
+        "attributePoints": "全智",
+        "strategy": ["隆中对", "时利", "气临"],
+        "equipment": ["完璧、天机", "神射、意志", "异常马"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：老诸葛亮上赤壁焚江缘分\n1.火攻+谋略+抵御\n2.必中（规避多）+谋略+抵御"
+    },
+    "matchup": "提速版伤害快，连穿强\n被憋尿弓、规避司马懿克制",
+    "remark": "明其方差大，想稳定可用惩前毖后\n高满红泥头车\n明显高于其他队伍一个档次",
+    "confidence": "medium",
+    "needsReview": ["周瑜第二战法缩写"]
+  },
+  {
+    "id": "team-mojing-s15-mid-special-guibi-simayi",
+    "groupId": "grp-mojing-s15-mid-special",
+    "name": "规避司马懿",
+    "formation": "鱼鳞阵",
+    "sortOrder": 2,
+    "slots": [
+      {
+        "position": 1,
+        "general": "诸葛亮",
+        "tactics": ["避其锐气", "调和阴阳"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "金鼓", "技艺"],
+        "equipment": ["先御", "游龙"]
+      },
+      {
+        "position": 2,
+        "general": "甘夫人",
+        "tactics": ["金城汤池", "步步为营"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "金鼓", "技艺"],
+        "equipment": ["完璧、先御", "游龙"]
+      },
+      {
+        "position": 3,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "拔刀相助"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "鬼谋", "励心"],
+        "equipment": ["远虑、先御", "灵心、锐目"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：不用\n或者司马懿上当阳血战\n规避+谋略+抵御"
+    },
+    "matchup": "优势sp周瑜老诸葛版本\n均势孙陆陆与憋尿弓，\n大劣皇马，曹丕司马懿",
+    "remark": "我打不了内战！\n适合sp周瑜多的区服",
+    "confidence": "medium",
+    "needsReview": ["司马懿第二战法是否为拔刀相助"]
+  },
+  {
+    "id": "team-mojing-s15-mid-special-caocao-bieniaogong",
+    "groupId": "grp-mojing-s15-mid-special",
+    "name": "曹操憋尿弓",
+    "formation": "方圆阵",
+    "sortOrder": 3,
+    "slots": [
+      {
+        "position": 1,
+        "general": "卞夫人",
+        "tactics": ["影·折冲御侮", "蓄势待发"],
+        "attributePoints": "全智",
+        "strategy": ["金书", "兵令", "大破"],
+        "equipment": ["完璧、先御", "游龙"]
+      },
+      {
+        "position": 2,
+        "general": "曹操",
+        "tactics": ["蹈锋饮血", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategy": ["金书下卷", "兵令", "敌勇"],
+        "equipment": ["专属、先御", "游龙"]
+      },
+      {
+        "position": 3,
+        "general": "太史慈",
+        "tactics": ["潜龙在渊", "万军辟易"],
+        "attributePoints": "二统全武",
+        "strategy": ["金书砺弦", "慢战", "慢斗"],
+        "equipment": ["意志、神射"]
+      }
+    ],
+    "bondParts": {
+      "raw": "缘分：太史慈上乌林背水缘分\n两天后多一个改缘，前期可用邓艾\n部件：连击+追击+抵御"
+    },
+    "matchup": "sp周瑜特攻队，大劣皇马和典韦\n手抓枪弓弓更好",
+    "remark": "目前改缘只有一个，有两种选择\n1.用邓艾版本\n2.现在用改缘，sp周瑜晚两天改\n有意志记得带上",
+    "confidence": "medium",
+    "needsReview": ["太史慈加点原文", "对抗关系第二行原文"]
+  },
+  {
+    "id": "team-chunchong-w12-high-red-chibi-gong",
+    "groupId": "grp-chunchong-w12-high-red",
+    "name": "赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 1,
+    "tags": ["高满红", "共存", "杯赛标配"],
+    "investmentTier": "high-red",
+    "variantNote": "W12赤壁惊涛高满红六队共存版本",
+    "slots": [
+      {
+        "position": 1,
+        "general": "SP周瑜",
+        "tactics": ["胜敌益强", "惩前/明其"],
+        "attributePoints": "一统全智",
+        "strategies": ["金-势连", "时利", "奇计"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["风华灵光"],
+        "mountTraits": ["安云照影"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": ["折冲御侮", "睿虑合图"],
+        "attributePoints": "一统全智",
+        "strategies": ["金-明吉", "先勇", "侦视"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 3,
+        "general": "老诸葛亮",
+        "tactics": ["机变无穷", "践墨随敌"],
+        "attributePoints": "一统全智",
+        "strategies": ["金-隆中", "气临", "时利"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["完璧铁壁"],
+        "mountTraits": ["游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【必中】【火攻】【谋略】"
+    },
+    "matchup": {
+      "raw": "为老诸葛亮添加【赤壁焚江】缘分。高打低情况下几乎没有任何队伍能反制，内战高一红都稳定踩头。",
+      "advantages": ["低红队伍", "普通内战"],
+      "disadvantages": []
+    },
+    "remark": "来自春虫虫 W12 赤壁惊涛攻略图。",
+    "confidence": "medium",
+    "needsReview": ["SP周瑜韬略第一格原文", "老诸葛亮称谓与韬略细字"]
+  },
+  {
+    "id": "team-chunchong-w12-high-red-weifeng-zhangliao",
+    "groupId": "grp-chunchong-w12-high-red",
+    "name": "魏锋张辽",
+    "formation": "鱼鳞阵",
+    "sortOrder": 2,
+    "tags": ["高满红", "共存", "魏锋"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "张辽",
+        "tactics": ["缮甲历兵", "勇冠三军"],
+        "attributePoints": "一统全武",
+        "strategies": ["金-奇战", "久战", "得势"],
+        "equipmentAttributes": ["武力先攻"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "SP诸葛亮",
+        "tactics": ["调和阴阳", "瞑目横矛"],
+        "attributePoints": "全智",
+        "strategies": ["金-八阵", "先勇", "敌勇"],
+        "equipmentAttributes": ["智力先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 3,
+        "general": "曹操",
+        "tactics": ["百战不殆", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategies": ["金-下卷", "政谋", "武烈"],
+        "equipmentAttributes": ["智力先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【规避】【连击】【治疗】"
+    },
+    "matchup": {
+      "raw": "可为 SP 诸葛亮添加乌林背水缘分，优势老周瑜、陆逊、典韦、孙坚与内战，缺点战损较大。",
+      "advantages": ["老周瑜", "陆逊", "典韦", "孙坚"],
+      "disadvantages": ["高战损"]
+    },
+    "remark": "图中定位为高满红最强六队共存之一。",
+    "confidence": "medium",
+    "needsReview": ["SP诸葛亮第二战法原文是否为瞑目横矛"]
+  },
+  {
+    "id": "team-chunchong-w12-high-red-huangma",
+    "groupId": "grp-chunchong-w12-high-red",
+    "name": "皇马",
+    "formation": "雁形阵",
+    "sortOrder": 3,
+    "tags": ["高满红", "共存", "皇马"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "潜龙在渊"],
+        "attributePoints": "全智",
+        "strategies": ["金-汉将", "机动", "励心"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御灵光"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "皇甫嵩",
+        "tactics": ["屹然不动", "忘私相助"],
+        "attributePoints": "全统",
+        "strategies": ["金-汉将", "兵令", "勤先"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["穿云照影"]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": ["金城汤池", "步步为营"],
+        "attributePoints": "170速全统",
+        "strategies": ["金-墨翟", "兵令", "合谋"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【抵御】【主动】【治疗】"
+    },
+    "matchup": {
+      "raw": "优 SP 周瑜、陆逊、太史慈、典韦、内战弓雪版本，缺点战损较大。",
+      "advantages": ["SP周瑜", "陆逊", "太史慈", "典韦"],
+      "disadvantages": ["战损较大"]
+    },
+    "remark": "图中作为高满红六队共存核心队。",
+    "confidence": "medium",
+    "needsReview": ["郝昭速度原文", "司马懿韬略第一格原文"]
+  },
+  {
+    "id": "team-chunchong-w12-high-red-qinwei-sunlulu",
+    "groupId": "grp-chunchong-w12-high-red",
+    "name": "亲卫-孙陆陆",
+    "formation": "雁形阵",
+    "sortOrder": 4,
+    "tags": ["高满红", "亲卫", "孙陆陆"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": ["江东燎原", "拔刀相同"],
+        "attributePoints": "一统全智",
+        "strategies": ["焚营", "料敌", "鬼谋"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["意志灵光"],
+        "mountTraits": ["渡火照影"]
+      },
+      {
+        "position": 2,
+        "general": "陆抗",
+        "tactics": ["影-折冲", "青囊急救"],
+        "attributePoints": "一统全智",
+        "strategies": ["金-诫书", "机动", "料敌"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["渡火"]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": ["风助火势", "御敌/天灾"],
+        "attributePoints": "全速",
+        "strategies": ["金-东汉", "机动", "励心"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["疾驰神速"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【主动】【火攻】【治疗】"
+    },
+    "matchup": {
+      "raw": "陆逊带意志可提高对抗典韦胜率，陆逊带意志可提高对抗憋尿胜率。",
+      "advantages": ["典韦", "憋尿弓"],
+      "disadvantages": []
+    },
+    "remark": "图中属于亲卫分区。",
+    "confidence": "low",
+    "needsReview": ["陆逊第二战法原文是否为拔刀相同", "韬略细字待复核"]
+  },
+  {
+    "id": "team-chunchong-w12-high-red-qinwei-zuotianjian",
+    "groupId": "grp-chunchong-w12-high-red",
+    "name": "亲卫-左田坚",
+    "formation": "箕形阵",
+    "sortOrder": 5,
+    "tags": ["高满红", "亲卫", "左田坚"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "左慈",
+        "tactics": ["避其锐气", "同舟共济"],
+        "attributePoints": "全智",
+        "strategies": ["金-九鼎", "先勇", "兵令"],
+        "equipmentAttributes": ["统率先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "田丰",
+        "tactics": ["运筹帷幄", "料事如神"],
+        "attributePoints": "全速",
+        "strategies": ["金-权略", "兵勇", "兵令"],
+        "equipmentAttributes": ["统率先攻"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 3,
+        "general": "群-孙坚",
+        "tactics": ["折将夺旗", "锐不可当"],
+        "attributePoints": "一统全武",
+        "strategies": ["金-讨逆", "得势", "兵令"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["穿云照影"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【主动】【兵刃】【治疗】"
+    },
+    "matchup": {
+      "raw": "优势司马懿、薪火、劣陆逊。",
+      "advantages": ["司马懿", "薪火"],
+      "disadvantages": ["陆逊"]
+    },
+    "remark": "图中备注为优势司马、新火，劣陆逊。",
+    "confidence": "medium",
+    "needsReview": ["田丰韬略第二格原文"]
+  },
+  {
+    "id": "team-chunchong-w12-high-red-qinwei-taiganyan",
+    "groupId": "grp-chunchong-w12-high-red",
+    "name": "亲卫-泰甘延",
+    "formation": "鱼鳞阵",
+    "sortOrder": 6,
+    "tags": ["高满红", "亲卫"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "魏延",
+        "tactics": ["影-胜敌", "蜀胆横锋"],
+        "attributePoints": "全智",
+        "strategies": ["金-粟血", "得势", "时利"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["神威铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "周泰",
+        "tactics": ["横征暴敛", "蹈锋饮血"],
+        "attributePoints": "全武",
+        "strategies": ["金-历战", "先勇", "互势"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 3,
+        "general": "甘夫人",
+        "tactics": ["战八方", "清风驱疾"],
+        "attributePoints": "全智",
+        "strategies": ["金-汉女", "敌勇", "故勇"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【规避】【必中】【治疗】"
+    },
+    "matchup": {
+      "raw": "可为周泰添加当阳血战改缘信物，脸好可胜 SP 周瑜战损，优司马懿、陆逊。",
+      "advantages": ["司马懿", "陆逊"],
+      "disadvantages": ["SP周瑜高红"]
+    },
+    "remark": "图中属于亲卫分区。",
+    "confidence": "medium",
+    "needsReview": ["魏延第一战法是否为影-胜敌", "甘夫人韬略第一格原文"]
+  },
+  {
+    "id": "team-chunchong-w12-civilian-dudugun",
+    "groupId": "grp-chunchong-w12-civilian",
+    "name": "都督枪",
+    "formation": "锥形阵",
+    "sortOrder": 1,
+    "tags": ["平民", "共存", "都督枪"],
+    "investmentTier": "civilian",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": ["江东燎原", "践墨随敌"],
+        "attributePoints": "全智",
+        "strategies": ["金-焚营", "鬼谋", "料敌"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["意志灵光"],
+        "mountTraits": ["渡火马"]
+      },
+      {
+        "position": 2,
+        "general": "SP周瑜",
+        "tactics": ["明其虚实", "折冲御侮"],
+        "attributePoints": "全智",
+        "strategies": ["金-势连", "时利", "奇计"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["风华灵光"],
+        "mountTraits": ["渡火马"]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": ["风助火势", "巧利天灾"],
+        "attributePoints": "二统全速",
+        "strategies": ["金-东汉", "机动", "励心"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["渡火马"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【主动】【火攻】【谋略】"
+    },
+    "matchup": {
+      "raw": "内战劣皇马，劣典韦，劣老周瑜，外战几乎全优，适合在普通区使用。",
+      "advantages": ["普通区外战"],
+      "disadvantages": ["皇马", "典韦", "老周瑜"]
+    },
+    "remark": "平民胜率最高六队共存分区。",
+    "confidence": "medium",
+    "needsReview": ["孙权加点原文是否为二统全速"]
+  },
+  {
+    "id": "team-chunchong-w12-civilian-yizhi-taishici",
+    "groupId": "grp-chunchong-w12-civilian",
+    "name": "意志太史慈",
+    "formation": "方圆阵",
+    "sortOrder": 2,
+    "tags": ["平民", "共存", "太史慈"],
+    "investmentTier": "civilian",
+    "slots": [
+      {
+        "position": 1,
+        "general": "卞夫人",
+        "tactics": ["影-折冲", "蓄势待发"],
+        "attributePoints": "二统全智",
+        "strategies": ["金-抱危", "文武", "互势"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "曹操",
+        "tactics": ["蹈锋饮血", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategies": ["金-下卷", "得势", "先勇"],
+        "equipmentAttributes": ["武力先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["追击"]
+      },
+      {
+        "position": 3,
+        "general": "太史慈",
+        "tactics": ["万军辟易", "潜龙在渊"],
+        "attributePoints": "二统全武",
+        "strategies": ["金-砺弦", "慢战", "慢斗"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["意志打磨"],
+        "mountTraits": ["追击"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【连击】【追击】【治疗】"
+    },
+    "matchup": {
+      "raw": "为太史慈添加乌林背水缘分，刚需意志装备；没意志玩不了。优势 SP 周瑜、陆逊、司马懿、劣典韦。",
+      "advantages": ["SP周瑜", "陆逊", "司马懿"],
+      "disadvantages": ["典韦"]
+    },
+    "remark": "图中强调刚需意志装备。",
+    "confidence": "medium",
+    "needsReview": ["卞夫人称谓原文", "曹操坐骑词条是否为追击"]
+  },
+  {
+    "id": "team-chunchong-w12-civilian-huangma",
+    "groupId": "grp-chunchong-w12-civilian",
+    "name": "皇马",
+    "formation": "箕型阵",
+    "sortOrder": 3,
+    "tags": ["平民", "共存", "皇马"],
+    "investmentTier": "civilian",
+    "slots": [
+      {
+        "position": 1,
+        "general": "皇甫嵩",
+        "tactics": ["屹然不动", "忘私相助"],
+        "attributePoints": "全统",
+        "strategies": ["金-汉将", "勤先", "励心"],
+        "equipmentAttributes": ["智力先攻"],
+        "equipmentTraits": ["先御灵光"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "拔刀相向"],
+        "attributePoints": "全智",
+        "strategies": ["金-汉将", "机动", "励心"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御灵光"],
+        "mountTraits": ["穿云照影"]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": ["金城汤池", "步步为营"],
+        "attributePoints": "170速全统",
+        "strategies": ["金-墨翟", "兵令", "合谋"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【抵御】【主动】【治疗】"
+    },
+    "matchup": {
+      "raw": "优 SP 周瑜、陆逊、内战弓雪版本，缺点战损较大，郝昭红度较低用箕形阵。",
+      "advantages": ["SP周瑜", "陆逊"],
+      "disadvantages": ["高战损"]
+    },
+    "remark": "平民分区皇马版本。",
+    "confidence": "medium",
+    "needsReview": ["箕型阵是否应统一为箕形阵", "司马懿第二战法原文"]
+  },
+  {
+    "id": "team-chunchong-w12-civilian-dangyang-xinhuo",
+    "groupId": "grp-chunchong-w12-civilian",
+    "name": "亲卫-当阳薪火枪",
+    "formation": "雁形阵",
+    "sortOrder": 4,
+    "tags": ["平民", "亲卫", "薪火"],
+    "investmentTier": "civilian",
+    "slots": [
+      {
+        "position": 1,
+        "general": "姜维",
+        "tactics": ["影-胜敌", "惩前毖后"],
+        "attributePoints": "全智",
+        "strategies": ["兼资", "文武", "胜敏"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["意志灵光"],
+        "mountTraits": ["穿云照影"]
+      },
+      {
+        "position": 2,
+        "general": "SP诸葛亮",
+        "tactics": ["避其锐气", "空城计"],
+        "attributePoints": "全智",
+        "strategies": ["金-八阵", "敌勇", "技艺"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙灵巧"]
+      },
+      {
+        "position": 3,
+        "general": "刘备",
+        "tactics": ["恩威并行", "调和阴阳"],
+        "attributePoints": "全智",
+        "strategies": ["金-仁义", "先勇", "时利"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["仁德铁壁"],
+        "mountTraits": ["游龙"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【规避】【谋略】【治疗】"
+    },
+    "matchup": {
+      "raw": "可为姜维添加当阳血战改缘信物，适合有高红姜维的平民玩家抗战损。",
+      "advantages": ["持久战"],
+      "disadvantages": []
+    },
+    "remark": "懒人送武勋队伍之外的亲卫薪火枪选择。",
+    "confidence": "low",
+    "needsReview": ["姜维韬略原文", "刘备装备词条原文"]
+  },
+  {
+    "id": "team-chunchong-w12-civilian-qinwei-zuoguanjian",
+    "groupId": "grp-chunchong-w12-civilian",
+    "name": "亲卫-左关坚/左田坚",
+    "formation": "箕形阵",
+    "sortOrder": 5,
+    "tags": ["平民", "亲卫", "左田坚"],
+    "investmentTier": "civilian",
+    "slots": [
+      {
+        "position": 1,
+        "general": "左慈",
+        "tactics": ["以静制动", "同舟共济"],
+        "attributePoints": "全智",
+        "strategies": ["金-九鼎", "先勇", "备战"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "关羽",
+        "tactics": ["冲锐巧变", "水淹七军"],
+        "attributePoints": "全智",
+        "strategies": ["金-王预", "机动", "励心"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["穿云照影"]
+      },
+      {
+        "position": 3,
+        "general": "群-孙坚",
+        "tactics": ["战八方", "镜-韬光"],
+        "attributePoints": "全武",
+        "strategies": ["金-讨逆", "机动", "励心"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["穿云照影"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【主动】【火攻】【治疗】"
+    },
+    "matchup": {
+      "raw": "主动艰险队。",
+      "advantages": [],
+      "disadvantages": []
+    },
+    "remark": "图中写作左关坚/左田坚，具体版本按武将持有调整。",
+    "confidence": "low",
+    "needsReview": ["队名原文与第二武将版本", "关羽第二战法原文是否为水淹七军"]
+  },
+  {
+    "id": "team-chunchong-w12-civilian-baibao-zhouyu",
+    "groupId": "grp-chunchong-w12-civilian",
+    "name": "亲卫-百爆老周瑜",
+    "formation": "箕形阵",
+    "sortOrder": 6,
+    "tags": ["平民", "亲卫", "百爆周瑜"],
+    "investmentTier": "civilian",
+    "slots": [
+      {
+        "position": 1,
+        "general": "诸葛瑾",
+        "tactics": ["共用蹈锋", "共用践墨"],
+        "attributePoints": "一智全智",
+        "strategies": ["金-明吉", "气临", "互势"],
+        "equipmentAttributes": ["智力先攻"],
+        "equipmentTraits": ["风华灵光"],
+        "mountTraits": ["渡火马"]
+      },
+      {
+        "position": 2,
+        "general": "周瑜",
+        "tactics": ["机变无穷", "胜敌益强"],
+        "attributePoints": "180速全智",
+        "strategies": ["金-势连", "时利", "夺计"],
+        "equipmentAttributes": ["智力先攻"],
+        "equipmentTraits": ["风华灵光"],
+        "mountTraits": ["渡火马"]
+      },
+      {
+        "position": 3,
+        "general": "荀彧",
+        "tactics": ["共用折冲", "全-明哲"],
+        "attributePoints": "全智",
+        "strategies": ["金-复汉", "机动", "励心"],
+        "equipmentAttributes": ["智力先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["渡火马"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【火攻】【必中】【治疗】"
+    },
+    "matchup": {
+      "raw": "可为荀彧添加赤壁焚江改缘信物，适合老周瑜红、新周瑜不红的玩家使用。",
+      "advantages": ["老周瑜红度高"],
+      "disadvantages": []
+    },
+    "remark": "图中标注全共用，战法占用需要复核。",
+    "confidence": "low",
+    "needsReview": ["共用战法原文", "荀彧第二战法原文"]
+  },
+  {
+    "id": "team-chunchong-w12-lazy-xiahouyuan",
+    "groupId": "grp-chunchong-w12-lazy",
+    "name": "武勋宝宝七队-追击夏侯渊",
+    "formation": "偃月阵",
+    "sortOrder": 1,
+    "tags": ["懒人", "武勋宝宝", "七队"],
+    "investmentTier": "lazy",
+    "slots": [
+      {
+        "position": 1,
+        "general": "夏侯渊",
+        "tactics": ["铁骑横冲", "兵贵神速"],
+        "attributePoints": "突斗",
+        "strategies": ["金-神速", "疾斗", "突斗"],
+        "equipmentAttributes": ["武力先攻"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["穿云照影"]
+      },
+      {
+        "position": 2,
+        "general": "马腾",
+        "tactics": ["挫锐折锋", "舍生取义"],
+        "attributePoints": "全统",
+        "strategies": ["金-铁骑", "先勇", "敌勇"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["君临"]
+      },
+      {
+        "position": 3,
+        "general": "乐进",
+        "tactics": ["三军夺气", "无难之志"],
+        "attributePoints": "全武",
+        "strategies": ["金-同登", "兵令", "兵令"],
+        "equipmentAttributes": ["武力先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["疾驰神速"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【连击】【追击】【治疗】"
+    },
+    "matchup": {
+      "raw": "快攻碰脸队，懒人送武勋队伍。",
+      "advantages": ["低配队伍"],
+      "disadvantages": []
+    },
+    "remark": "图中绿色分区为懒人七队选择。",
+    "confidence": "medium",
+    "needsReview": ["夏侯渊韬略第一格原文", "乐进韬略重复兵令是否为原文"]
+  },
+  {
+    "id": "team-chunchong-w12-lazy-dangyang-taoyuan",
+    "groupId": "grp-chunchong-w12-lazy",
+    "name": "武勋宝宝八队-当阳桃园",
+    "formation": "箕形阵",
+    "sortOrder": 2,
+    "tags": ["懒人", "武勋宝宝", "八队"],
+    "investmentTier": "lazy",
+    "slots": [
+      {
+        "position": 1,
+        "general": "刘备",
+        "tactics": ["恩威并行", "以静制动"],
+        "attributePoints": "全智",
+        "strategies": ["金-仁义", "先勇", "敌勇"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["仁德铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "张飞",
+        "tactics": ["十面埋伏", "断戈夺锋"],
+        "attributePoints": "全速",
+        "strategies": ["金-新亭", "机动", "励心"],
+        "equipmentAttributes": ["武力先攻"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["惊水神速"]
+      },
+      {
+        "position": 3,
+        "general": "关羽",
+        "tactics": ["冲锐巧变", "水淹七军"],
+        "attributePoints": "全武",
+        "strategies": ["金-王预", "机动", "励心"],
+        "equipmentAttributes": ["武力统率"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["穿云照影"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【规避】【主动】【治疗】"
+    },
+    "matchup": {
+      "raw": "缘分拆武队，懒人送武勋队伍。",
+      "advantages": ["低配队伍"],
+      "disadvantages": []
+    },
+    "remark": "图中绿色分区为懒人八队选择。",
+    "confidence": "medium",
+    "needsReview": ["张飞装备词条原文", "刘备第二战法原文"]
+  },
+  {
+    "id": "team-chunchong-w12-lazy-nanman",
+    "groupId": "grp-chunchong-w12-lazy",
+    "name": "武勋宝宝八队-纯血蛮",
+    "formation": "箕形阵",
+    "sortOrder": 3,
+    "tags": ["懒人", "武勋宝宝", "南蛮"],
+    "investmentTier": "lazy",
+    "slots": [
+      {
+        "position": 1,
+        "general": "孟获",
+        "tactics": ["固若金汤", "轻装驰援"],
+        "attributePoints": "全统",
+        "strategies": ["金-保南", "故勇", "先勇"],
+        "equipmentAttributes": ["兵刃"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["游龙"]
+      },
+      {
+        "position": 2,
+        "general": "祝融夫人",
+        "tactics": ["及锋而试", "威名显赫"],
+        "attributePoints": "全速",
+        "strategies": ["金-西疾", "得势", "时利"],
+        "equipmentAttributes": ["武力先攻"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["穿云照影"]
+      },
+      {
+        "position": 3,
+        "general": "木鹿大王",
+        "tactics": ["运筹帷幄", "指点乾坤"],
+        "attributePoints": "全智",
+        "strategies": ["金-巫医", "励心", "时利"],
+        "equipmentAttributes": ["智力统率"],
+        "equipmentTraits": ["神威铁壁"],
+        "mountTraits": ["疾驰神速"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件：【兵刃】【必中】【治疗】"
+    },
+    "matchup": {
+      "raw": "懒人送武勋队伍。",
+      "advantages": ["低配队伍"],
+      "disadvantages": []
+    },
+    "remark": "图中绿色分区为懒人八队选择。",
+    "confidence": "medium",
+    "needsReview": ["南蛮三人韬略细字待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-extreme-sun-zhou-lu",
+    "groupId": "grp-junbujian-chibi-extreme-main",
+    "name": "孙周陆",
+    "formation": "锥形阵",
+    "sortOrder": 1,
+    "tags": ["极致战功", "高满红", "主城"],
+    "investmentTier": "high-red",
+    "variantNote": "热插座红颜高满主城三队版本",
+    "slots": [
+      {
+        "position": 1,
+        "general": "孙权",
+        "tactics": ["风助火势", "巧利天灾"],
+        "attributePoints": "全速",
+        "strategies": ["东汉观记", "机动", "励心"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["腾霄神速"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "周瑜",
+        "tactics": ["践墨随敌", "折冲御侮"],
+        "attributePoints": "全智",
+        "strategies": ["势连", "夺计", "时利"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["风华渡火"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "陆逊",
+        "tactics": ["江东燎原", "拔刀相向"],
+        "attributePoints": "30速全智",
+        "strategies": ["焚营", "励心", "机动"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["完璧集智"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "部件选择：主动 + 火攻 + 治疗/谋略"
+    },
+    "matchup": {
+      "raw": "劣平同红度赤壁，大劣魏锋逆流体系队伍；打其他泥头车，后期乱战能力极强，相对比赤壁弓生态更好。",
+      "advantages": ["泥头车", "乱战"],
+      "disadvantages": ["同红赤壁", "魏锋逆流体系"]
+    },
+    "remark": "君不见图极致战功版主城队，部分坐骑词条待复核。",
+    "confidence": "medium",
+    "needsReview": ["坐骑词条待复核", "队名按武将组合暂定为孙周陆"]
+  },
+  {
+    "id": "team-junbujian-chibi-extreme-yulin-dianwei",
+    "groupId": "grp-junbujian-chibi-extreme-main",
+    "name": "鱼鳞阵典韦",
+    "formation": "鱼鳞阵",
+    "sortOrder": 2,
+    "tags": ["极致战功", "高满红", "典韦"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "典韦",
+        "tactics": ["胜敌益强", "万夫莫当"],
+        "attributePoints": "全武（二统）",
+        "strategies": ["御战", "武锋", "集气/分合"],
+        "equipmentAttributes": ["武统"],
+        "equipmentTraits": ["无畏神锋"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛亮",
+        "tactics": ["折冲御侮", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategies": ["八阵", "武烈", "先勇"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["灵巧困龙"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "甘夫人",
+        "tactics": ["调和阴阳", "金城汤池/瞑目横矛"],
+        "attributePoints": "全智",
+        "strategies": ["汉女传", "备战", "兵教/敌勇"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["完璧困龙"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "鱼鳞阵典韦前排；部件选择：规避 + 连击 + 抵御"
+    },
+    "matchup": {
+      "raw": "大劣皇马；闪避触发多的泥头车不闪就会比较难受。本质上是不怕追击的变种赵云。",
+      "advantages": ["追击队"],
+      "disadvantages": ["皇马"]
+    },
+    "remark": "图中提示懒人可置换金城汤池，瞑目替代容错较低。",
+    "confidence": "medium",
+    "needsReview": ["甘夫人第二战法分歧原文", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-extreme-huangma",
+    "groupId": "grp-junbujian-chibi-extreme-main",
+    "name": "皇马",
+    "formation": "雁形阵",
+    "sortOrder": 3,
+    "tags": ["极致战功", "高满红", "皇马"],
+    "investmentTier": "high-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "潜龙在渊"],
+        "attributePoints": "全智",
+        "strategies": ["大略", "夺计", "奇智"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["先御远虑"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "皇甫嵩",
+        "tactics": ["屹然不动", "忘私相助"],
+        "attributePoints": "全统",
+        "strategies": ["汉将之略", "兵令", "大破"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": ["金城汤池", "步步为营"],
+        "attributePoints": "全统",
+        "strategies": ["墨翟天工", "兵令", "合谋"],
+        "equipmentAttributes": ["统速"],
+        "equipmentTraits": ["先御疾驰"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "雁形阵皇甫嵩郝昭前排；部件选择：抵御 + 谋略 + 治疗"
+    },
+    "matchup": {
+      "raw": "不吃共存，最适合当前环境的万金油。",
+      "advantages": ["万金油"],
+      "disadvantages": []
+    },
+    "remark": "君不见极致战功版皇马。",
+    "confidence": "medium",
+    "needsReview": ["坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-balanced-chibi-gong",
+    "groupId": "grp-junbujian-chibi-balanced-main",
+    "name": "赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 1,
+    "tags": ["均衡懒人", "高红", "赤壁弓"],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "周瑜",
+        "tactics": ["胜敌益强", "惩前/潜师/明其"],
+        "attributePoints": "全智",
+        "strategies": ["势连", "夺计", "时利"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["风华渡火"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": ["折冲御侮", "睿虑合图"],
+        "attributePoints": "全智（一统）",
+        "strategies": ["笃行", "侦视", "宣智/敌勇"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["磐石渡火"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "诸葛亮",
+        "tactics": ["机变无穷", "践墨随敌"],
+        "attributePoints": "全智（三统）",
+        "strategies": ["隆中对", "夺计", "气临"],
+        "equipmentAttributes": ["智统/速"],
+        "equipmentTraits": ["完璧渡火"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "偃月阵周瑜诸葛亮前排；诸葛亮转赤壁焚江；部件：必中 + 火攻 + 谋略"
+    },
+    "matchup": {
+      "raw": "当期环境变差，依旧是最强势的队伍没有之一。",
+      "advantages": ["多数环境队"],
+      "disadvantages": []
+    },
+    "remark": "君不见均衡懒人版赤壁弓。",
+    "confidence": "medium",
+    "needsReview": ["周瑜第二战法多选原文", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-balanced-zuotianjian",
+    "groupId": "grp-junbujian-chibi-balanced-main",
+    "name": "左田坚",
+    "formation": "箕形阵",
+    "sortOrder": 2,
+    "tags": ["均衡懒人", "高红", "左田坚"],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "左慈",
+        "tactics": ["折冲御侮", "践墨随敌（伏波营）"],
+        "attributePoints": "全智（三统）",
+        "strategies": ["九鼎丹经", "先勇", "兵令"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["仙术"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "田丰",
+        "tactics": ["运筹帷幄", "料事如神"],
+        "attributePoints": "全速",
+        "strategies": ["权略", "互势", "兵令"],
+        "equipmentAttributes": ["统速"],
+        "equipmentTraits": ["磐石神速"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "孙坚",
+        "tactics": ["拔刀相向", "斩将夺旗"],
+        "attributePoints": "全武（一统）",
+        "strategies": ["讨逆全书", "鬼谋", "励心"],
+        "equipmentAttributes": ["武速"],
+        "equipmentTraits": ["神威集智"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "箕形阵左慈前排；部件选择：主动 + 兵刃 + 抵御/必中"
+    },
+    "matchup": {
+      "raw": "打不过任何弓弓枪，需手操抓盾。适合司马懿、憋尿弓多的大区使用。",
+      "advantages": ["盾队"],
+      "disadvantages": ["弓弓枪"]
+    },
+    "remark": "君不见图提示可与副三典韦相互交替。",
+    "confidence": "medium",
+    "needsReview": ["左慈第二战法伏波营标注", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-low-red-caocao-bieniaogong",
+    "groupId": "grp-junbujian-chibi-low-red-main",
+    "name": "曹操憋尿弓",
+    "formation": "方圆阵",
+    "sortOrder": 1,
+    "tags": ["低红白板", "憋尿弓"],
+    "investmentTier": "low-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "卞夫人",
+        "tactics": ["蓄势待发", "折冲御侮"],
+        "attributePoints": "全智（三统）",
+        "strategies": ["挽危", "兵令", "敌勇"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["待复核"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "曹操",
+        "tactics": ["蹈锋饮血", "魏锋逆流"],
+        "attributePoints": "全智",
+        "strategies": ["大破", "先勇", "兵令"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["待复核"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "太史慈",
+        "tactics": ["潜龙在渊", "万军辟易"],
+        "attributePoints": "全武",
+        "strategies": ["砺弦", "慢斗", "疾战"],
+        "equipmentAttributes": ["武速"],
+        "equipmentTraits": ["意志打磨"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "方圆阵卞夫人曹操前排；太史慈转乌林背水；部件：抵御 + 追击 + 治疗"
+    },
+    "matchup": {
+      "raw": "太史慈刚需乌林背水转职和意志装备，无脑抓弓弓枪，怕孙周陆、司马懿，偶尔打赢典韦/张辽。",
+      "advantages": ["弓弓枪"],
+      "disadvantages": ["孙周陆", "司马懿"]
+    },
+    "remark": "君不见低红白板主三憋尿弓。",
+    "confidence": "low",
+    "needsReview": ["卞夫人装备词条待复核", "曹操装备词条待复核", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-sub-ganweizhou",
+    "groupId": "grp-junbujian-chibi-sub-teams",
+    "name": "甘魏周",
+    "formation": "锥形阵",
+    "sortOrder": 1,
+    "tags": ["副队", "魏延"],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "甘夫人",
+        "tactics": ["战八方", "折冲御侮/调和阴阳"],
+        "attributePoints": "全智",
+        "strategies": ["汉女传", "技艺", "先勇"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["万象困龙"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "魏延",
+        "tactics": ["蜀胆横锋", "胜敌益强"],
+        "attributePoints": "全武",
+        "strategies": ["粟血书", "久战", "时利"],
+        "equipmentAttributes": ["武统"],
+        "equipmentTraits": ["神威打磨"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "周泰",
+        "tactics": ["横征暴敛", "蹈锋饮血"],
+        "attributePoints": "全统",
+        "strategies": ["历战", "气临", "敌勇"],
+        "equipmentAttributes": ["统"],
+        "equipmentTraits": ["帅为主"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "锥形阵魏延前排；部件选择：规避 + 抵御 + 治疗"
+    },
+    "matchup": {
+      "raw": "抓满红孙坚、抓满红司马懿，偶尔打赢张辽/典韦，大劣周瑜。",
+      "advantages": ["孙坚", "司马懿"],
+      "disadvantages": ["周瑜"]
+    },
+    "remark": "君不见白板低红副三分区。",
+    "confidence": "low",
+    "needsReview": ["甘夫人第二战法分歧", "周泰装备词条原文", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-low-red-chibi-gong",
+    "groupId": "grp-junbujian-chibi-low-red-main",
+    "name": "赤壁弓",
+    "formation": "偃月阵",
+    "sortOrder": 2,
+    "tags": ["低红白板", "赤壁弓"],
+    "investmentTier": "low-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "周瑜",
+        "tactics": ["胜敌益强", "明其虚实"],
+        "attributePoints": "全智",
+        "strategies": ["势连", "夺计", "时利"],
+        "equipmentAttributes": ["统/速"],
+        "equipmentTraits": ["风华渡火"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "诸葛瑾",
+        "tactics": ["折冲御侮", "睿虑合图"],
+        "attributePoints": "全智（一统）",
+        "strategies": ["笃行", "侦视", "宣智/敌勇"],
+        "equipmentAttributes": ["统"],
+        "equipmentTraits": ["磐石渡火"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "诸葛亮",
+        "tactics": ["机变无穷", "践墨随敌"],
+        "attributePoints": "全智（三统）",
+        "strategies": ["隆中对", "夺计", "气临"],
+        "equipmentAttributes": ["统/速"],
+        "equipmentTraits": ["完璧渡火"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "偃月阵周瑜诸葛亮前排；诸葛亮转赤壁焚江；部件：必中 + 火攻 + 谋略"
+    },
+    "matchup": {
+      "raw": "第二个信物出现以后给诸葛亮转赤壁焚江，此时才可和太史慈完美共存。",
+      "advantages": ["低红主三"],
+      "disadvantages": []
+    },
+    "remark": "君不见主三强力版低红白板赤壁弓。",
+    "confidence": "medium",
+    "needsReview": ["装备属性原文待复核", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-low-red-huangma",
+    "groupId": "grp-junbujian-chibi-low-red-main",
+    "name": "白板皇马",
+    "formation": "雁形阵",
+    "sortOrder": 3,
+    "tags": ["低红白板", "皇马"],
+    "investmentTier": "low-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "司马懿",
+        "tactics": ["未雨绸缪", "潜龙在渊（伏波营）"],
+        "attributePoints": "全智",
+        "strategies": ["大略", "夺计", "奇智"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["先御远虑"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "皇甫嵩",
+        "tactics": ["屹然不动", "忘私相助"],
+        "attributePoints": "全统",
+        "strategies": ["汉将之略", "兵令", "大破"],
+        "equipmentAttributes": ["智统"],
+        "equipmentTraits": ["先御铁壁"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "郝昭",
+        "tactics": ["金城汤池", "步步为营"],
+        "attributePoints": "全统",
+        "strategies": ["墨翟天工", "兵令", "合谋"],
+        "equipmentAttributes": ["统速"],
+        "equipmentTraits": ["先御疾驰"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "雁形阵皇甫嵩郝昭前排；部件选择：抵御 + 谋略 + 治疗"
+    },
+    "matchup": {
+      "raw": "白板低红的顶梁柱，大克满红魏锋逆流所有流派。",
+      "advantages": ["魏锋逆流"],
+      "disadvantages": []
+    },
+    "remark": "君不见白板低红副三分区同类皇马口径。",
+    "confidence": "medium",
+    "needsReview": ["司马懿第二战法伏波营标注", "坐骑词条待复核"]
+  },
+  {
+    "id": "team-junbujian-chibi-sub-sunlulu",
+    "groupId": "grp-junbujian-chibi-sub-teams",
+    "name": "孙陆陆",
+    "formation": "雁形阵",
+    "sortOrder": 2,
+    "tags": ["副队", "孙陆陆"],
+    "investmentTier": "mid-red",
+    "slots": [
+      {
+        "position": 1,
+        "general": "陆逊",
+        "tactics": ["江东燎原", "拔刀相向"],
+        "attributePoints": "全智（一统）",
+        "strategies": ["焚营", "励心", "鬼谋"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["集智意志"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 2,
+        "general": "陆抗",
+        "tactics": ["折冲御侮", "青囊急救"],
+        "attributePoints": "全智",
+        "strategies": ["速晋伐疏", "机动", "大破"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["铁壁愈合"],
+        "mountTraits": ["待复核"]
+      },
+      {
+        "position": 3,
+        "general": "孙权",
+        "tactics": ["风助火势", "御敌临前"],
+        "attributePoints": "全速",
+        "strategies": ["东汉观记", "机动", "励心"],
+        "equipmentAttributes": ["智速"],
+        "equipmentTraits": ["腾霄疾驰"],
+        "mountTraits": ["待复核"]
+      }
+    ],
+    "bondParts": {
+      "raw": "雁形阵陆抗孙权前排；部件选择：主动 + 火攻 + 谋略"
+    },
+    "matchup": {
+      "raw": "大劣魏锋逆流，上限较高，正常发挥大部分队伍依旧有一战之力。",
+      "advantages": ["常规队伍"],
+      "disadvantages": ["魏锋逆流"]
+    },
+    "remark": "君不见白板低红副三分区。",
+    "confidence": "medium",
+    "needsReview": ["陆抗韬略第一格原文", "坐骑词条待复核"]
+  }
+]

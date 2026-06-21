@@ -1,0 +1,758 @@
+[
+  {
+    "id": "s15-mid-tactic-fd43dc95",
+    "seasonId": "s15-mid",
+    "name": "拔刀相同",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-d73a592f",
+    "seasonId": "s15-mid",
+    "name": "拔刀相向",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-bd655db4",
+    "seasonId": "s15-mid",
+    "name": "拔刀相助",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-bc1d0828",
+    "seasonId": "s15-mid",
+    "name": "百战/舍生",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-dcb2d196",
+    "seasonId": "s15-mid",
+    "name": "百战不殆",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-e3904993",
+    "seasonId": "s15-mid",
+    "name": "避其锐气",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-cf9d4bfd",
+    "seasonId": "s15-mid",
+    "name": "兵贵神速",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-ac4d1306",
+    "seasonId": "s15-mid",
+    "name": "步步为营",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-21959e34",
+    "seasonId": "s15-mid",
+    "name": "瞋目横矛",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-c4a1cfa5",
+    "seasonId": "s15-mid",
+    "name": "惩前/明其",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-82766c31",
+    "seasonId": "s15-mid",
+    "name": "惩前/潜师/明其",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-e56648cf",
+    "seasonId": "s15-mid",
+    "name": "惩前毖后",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-fb8685c3",
+    "seasonId": "s15-mid",
+    "name": "冲锐巧变",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-2f57c7bc",
+    "seasonId": "s15-mid",
+    "name": "挫锐折锋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-9fc07cb7",
+    "seasonId": "s15-mid",
+    "name": "蹈锋/机变",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-1ce96fad",
+    "seasonId": "s15-mid",
+    "name": "蹈锋饮血",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-c36ab966",
+    "seasonId": "s15-mid",
+    "name": "调和阴阳",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-31cde834",
+    "seasonId": "s15-mid",
+    "name": "断敌/践墨",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-7b7b5e5b",
+    "seasonId": "s15-mid",
+    "name": "断戈夺锋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-fc2dbaac",
+    "seasonId": "s15-mid",
+    "name": "恩威并行",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-b40cdd72",
+    "seasonId": "s15-mid",
+    "name": "风助火势",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-9d6cbf3e",
+    "seasonId": "s15-mid",
+    "name": "共用蹈锋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-c84a5e7f",
+    "seasonId": "s15-mid",
+    "name": "共用践墨",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-034ead3d",
+    "seasonId": "s15-mid",
+    "name": "共用折冲",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-98c03d75",
+    "seasonId": "s15-mid",
+    "name": "固若金汤",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-8eedffce",
+    "seasonId": "s15-mid",
+    "name": "横征暴敛",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-721c0719",
+    "seasonId": "s15-mid",
+    "name": "机变无穷",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-5aa8d486",
+    "seasonId": "s15-mid",
+    "name": "及锋而试",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-0d1d56c8",
+    "seasonId": "s15-mid",
+    "name": "践墨/江东",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-1510054b",
+    "seasonId": "s15-mid",
+    "name": "践墨随敌",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-bb39b6fe",
+    "seasonId": "s15-mid",
+    "name": "践墨随敌（伏波营）",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-8bb66588",
+    "seasonId": "s15-mid",
+    "name": "江东燎原",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-8bbf2985",
+    "seasonId": "s15-mid",
+    "name": "金城汤池",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-5915e6dd",
+    "seasonId": "s15-mid",
+    "name": "金城汤池/瞑目横矛",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-6bb1aea9",
+    "seasonId": "s15-mid",
+    "name": "镜-韬光",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-17bd1ce3",
+    "seasonId": "s15-mid",
+    "name": "空城计",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-a439e8e2",
+    "seasonId": "s15-mid",
+    "name": "狂风大作",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-87768e2c",
+    "seasonId": "s15-mid",
+    "name": "料事如神",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-1279e1d3",
+    "seasonId": "s15-mid",
+    "name": "明其/惩前",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-95eae3c7",
+    "seasonId": "s15-mid",
+    "name": "明其虚实",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-76b837b9",
+    "seasonId": "s15-mid",
+    "name": "瞑目横矛",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-0c782cda",
+    "seasonId": "s15-mid",
+    "name": "潜龙在渊",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-a39c0060",
+    "seasonId": "s15-mid",
+    "name": "潜龙在渊（伏波营）",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-167893a6",
+    "seasonId": "s15-mid",
+    "name": "巧利天灾",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-9ed9bb00",
+    "seasonId": "s15-mid",
+    "name": "巧利天灾（1级）",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-79667b68",
+    "seasonId": "s15-mid",
+    "name": "青囊急救",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-a336f3b3",
+    "seasonId": "s15-mid",
+    "name": "轻装驰援",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-52259f22",
+    "seasonId": "s15-mid",
+    "name": "清风驱疾",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-e9c05ebd",
+    "seasonId": "s15-mid",
+    "name": "全-明哲",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-7d306b5b",
+    "seasonId": "s15-mid",
+    "name": "锐不可当",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-9b1f10e5",
+    "seasonId": "s15-mid",
+    "name": "睿虑合图",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-82412b8b",
+    "seasonId": "s15-mid",
+    "name": "三军夺气",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-7c66a7cb",
+    "seasonId": "s15-mid",
+    "name": "缮甲历兵",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-37b2f566",
+    "seasonId": "s15-mid",
+    "name": "舍生取义",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-6b351e78",
+    "seasonId": "s15-mid",
+    "name": "胜敌益强",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-90893868",
+    "seasonId": "s15-mid",
+    "name": "十面埋伏",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-f924ee3e",
+    "seasonId": "s15-mid",
+    "name": "蜀胆横锋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-ae6373d8",
+    "seasonId": "s15-mid",
+    "name": "水淹七军",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-3806861b",
+    "seasonId": "s15-mid",
+    "name": "铁骑横冲",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-a853881a",
+    "seasonId": "s15-mid",
+    "name": "同舟共济",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-32745fe3",
+    "seasonId": "s15-mid",
+    "name": "万夫莫当",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-adb61c6f",
+    "seasonId": "s15-mid",
+    "name": "万军辟易",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-ff1bb740",
+    "seasonId": "s15-mid",
+    "name": "忘私相助",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-5579e63b",
+    "seasonId": "s15-mid",
+    "name": "威名显赫",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-890de8e3",
+    "seasonId": "s15-mid",
+    "name": "未雨绸缪",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-6b00e202",
+    "seasonId": "s15-mid",
+    "name": "魏锋逆流",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-433c4fe2",
+    "seasonId": "s15-mid",
+    "name": "无难之志",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-975598d5",
+    "seasonId": "s15-mid",
+    "name": "蓄势待发",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-894375ff",
+    "seasonId": "s15-mid",
+    "name": "以静制动",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-559c7ae9",
+    "seasonId": "s15-mid",
+    "name": "屹然不动",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-08216035",
+    "seasonId": "s15-mid",
+    "name": "影-胜敌",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-32bc3a1d",
+    "seasonId": "s15-mid",
+    "name": "影-折冲",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-c446649f",
+    "seasonId": "s15-mid",
+    "name": "影·折冲",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-839c9dd0",
+    "seasonId": "s15-mid",
+    "name": "影·折冲御侮",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-b3278164",
+    "seasonId": "s15-mid",
+    "name": "勇冠三军",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-92b7f1a7",
+    "seasonId": "s15-mid",
+    "name": "御敌/天灾",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-008ff5ba",
+    "seasonId": "s15-mid",
+    "name": "御敌临前",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-15bd1f0e",
+    "seasonId": "s15-mid",
+    "name": "运筹帷幄",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-f6cf46c2",
+    "seasonId": "s15-mid",
+    "name": "斩将夺旗",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-4cc36bd7",
+    "seasonId": "s15-mid",
+    "name": "战八方",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-c6ba2988",
+    "seasonId": "s15-mid",
+    "name": "折冲御侮",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-4a139f3d",
+    "seasonId": "s15-mid",
+    "name": "折冲御侮/调和阴阳",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-80488ab8",
+    "seasonId": "s15-mid",
+    "name": "折将夺旗",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-tactic-e05d660c",
+    "seasonId": "s15-mid",
+    "name": "指点乾坤",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  }
+]

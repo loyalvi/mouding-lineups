@@ -1,0 +1,587 @@
+[
+  {
+    "id": "s15-mid-equipment-82f359ab",
+    "seasonId": "s15-mid",
+    "name": "兵刃",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-d7660d15",
+    "seasonId": "s15-mid",
+    "name": "渡火",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-9ba32579",
+    "seasonId": "s15-mid",
+    "name": "渡火、灵光",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-53ae1102",
+    "seasonId": "s15-mid",
+    "name": "渡火马",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-89db5ff0",
+    "seasonId": "s15-mid",
+    "name": "风华",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-be56c073",
+    "seasonId": "s15-mid",
+    "name": "风华、先御",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-2db5d4ec",
+    "seasonId": "s15-mid",
+    "name": "风华渡火",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-b2d2d076",
+    "seasonId": "s15-mid",
+    "name": "风华灵光",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-fd29fbe0",
+    "seasonId": "s15-mid",
+    "name": "疾驰神速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-031ad0ab",
+    "seasonId": "s15-mid",
+    "name": "集智、腾霄",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-cbcf9038",
+    "seasonId": "s15-mid",
+    "name": "集智、意志",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-1ae68c5d",
+    "seasonId": "s15-mid",
+    "name": "集智意志",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-4f8afc92",
+    "seasonId": "s15-mid",
+    "name": "灵巧困龙",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-c3541fed",
+    "seasonId": "s15-mid",
+    "name": "灵心、锐目",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-157e2f88",
+    "seasonId": "s15-mid",
+    "name": "磐石、完璧",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-8f269425",
+    "seasonId": "s15-mid",
+    "name": "磐石渡火",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-74c01c37",
+    "seasonId": "s15-mid",
+    "name": "磐石神速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-506a9e86",
+    "seasonId": "s15-mid",
+    "name": "仁德铁壁",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-3488e20c",
+    "seasonId": "s15-mid",
+    "name": "神射、意志",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-b8955359",
+    "seasonId": "s15-mid",
+    "name": "神威打磨",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-a455c71c",
+    "seasonId": "s15-mid",
+    "name": "神威集智",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-606344e9",
+    "seasonId": "s15-mid",
+    "name": "神威铁壁",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-680a4ded",
+    "seasonId": "s15-mid",
+    "name": "帅为主",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-caa95d69",
+    "seasonId": "s15-mid",
+    "name": "腾霄",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-7b9fa9e1",
+    "seasonId": "s15-mid",
+    "name": "腾霄疾驰",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-79153ef9",
+    "seasonId": "s15-mid",
+    "name": "腾霄神速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-f0d71a2a",
+    "seasonId": "s15-mid",
+    "name": "铁壁愈合",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-7e85ecf0",
+    "seasonId": "s15-mid",
+    "name": "统",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-551b394e",
+    "seasonId": "s15-mid",
+    "name": "统/速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-d2f3b8b3",
+    "seasonId": "s15-mid",
+    "name": "统率先攻",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-1e46b462",
+    "seasonId": "s15-mid",
+    "name": "统速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-e0e79dc3",
+    "seasonId": "s15-mid",
+    "name": "完璧",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-148f5958",
+    "seasonId": "s15-mid",
+    "name": "完璧、天机",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-8d61463c",
+    "seasonId": "s15-mid",
+    "name": "完璧、先御",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-e27cb853",
+    "seasonId": "s15-mid",
+    "name": "完璧渡火",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-4664de27",
+    "seasonId": "s15-mid",
+    "name": "完璧集智",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-146e628b",
+    "seasonId": "s15-mid",
+    "name": "完璧困龙",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-4b68c76f",
+    "seasonId": "s15-mid",
+    "name": "完璧铁壁",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-6f00476d",
+    "seasonId": "s15-mid",
+    "name": "万象困龙",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-f58df5e6",
+    "seasonId": "s15-mid",
+    "name": "无畏神锋",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-756e9deb",
+    "seasonId": "s15-mid",
+    "name": "武力统率",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-e5d2e6a6",
+    "seasonId": "s15-mid",
+    "name": "武力先攻",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-d821e0bd",
+    "seasonId": "s15-mid",
+    "name": "武速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-d48ae7bb",
+    "seasonId": "s15-mid",
+    "name": "武统",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-1ff35392",
+    "seasonId": "s15-mid",
+    "name": "仙术",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-4fd83dfc",
+    "seasonId": "s15-mid",
+    "name": "先御",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-dddb455a",
+    "seasonId": "s15-mid",
+    "name": "先御、磐石",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-3d860d2c",
+    "seasonId": "s15-mid",
+    "name": "先御疾驰",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-6d57dc6f",
+    "seasonId": "s15-mid",
+    "name": "先御灵光",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-a6e21e4e",
+    "seasonId": "s15-mid",
+    "name": "先御铁壁",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-40653911",
+    "seasonId": "s15-mid",
+    "name": "先御远虑",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-eba21ee4",
+    "seasonId": "s15-mid",
+    "name": "异常马",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-f290d9a8",
+    "seasonId": "s15-mid",
+    "name": "意志、神射",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-661f686d",
+    "seasonId": "s15-mid",
+    "name": "意志、完璧",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-5fd7022b",
+    "seasonId": "s15-mid",
+    "name": "意志打磨",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-a53e1550",
+    "seasonId": "s15-mid",
+    "name": "意志灵光",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-fdef0f80",
+    "seasonId": "s15-mid",
+    "name": "游龙",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-db4b9e41",
+    "seasonId": "s15-mid",
+    "name": "游龙马",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-f8b34838",
+    "seasonId": "s15-mid",
+    "name": "远虑、先御",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-76ba9a71",
+    "seasonId": "s15-mid",
+    "name": "智力统率",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-1dc81bf0",
+    "seasonId": "s15-mid",
+    "name": "智力先攻",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-878197da",
+    "seasonId": "s15-mid",
+    "name": "智速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-b45d1d4e",
+    "seasonId": "s15-mid",
+    "name": "智统",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-f72af472",
+    "seasonId": "s15-mid",
+    "name": "智统/速",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-equipment-e4b19d8b",
+    "seasonId": "s15-mid",
+    "name": "专属、先御",
+    "aliases": [],
+    "category": "raw-equipment",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  }
+]

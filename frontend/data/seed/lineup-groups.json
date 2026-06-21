@@ -1,0 +1,92 @@
+[
+  {
+    "id": "grp-mojing-s15-mid-a",
+    "releaseId": "rel-mojing-laobiao-s15-mid-image",
+    "type": "coexistence",
+    "planName": "A方案",
+    "title": "S15中期四队共存 A方案",
+    "sortOrder": 1,
+    "summary": "赤壁弓、皇马、鱼鳞阵典韦、孙陆陆。"
+  },
+  {
+    "id": "grp-mojing-s15-mid-b",
+    "releaseId": "rel-mojing-laobiao-s15-mid-image",
+    "type": "coexistence",
+    "planName": "B方案",
+    "title": "S15中期四队共存 B方案",
+    "sortOrder": 2,
+    "summary": "孙陆周、皇马、鱼鳞阵典韦、百爆周瑜。"
+  },
+  {
+    "id": "grp-mojing-s15-mid-special",
+    "releaseId": "rel-mojing-laobiao-s15-mid-image",
+    "type": "special-attack",
+    "planName": "特攻三队共存",
+    "title": "S15中期 特攻三队共存",
+    "sortOrder": 3,
+    "summary": "赤壁弓、规避司马懿、曹操憋尿弓。"
+  },
+  {
+    "id": "grp-junbujian-chibi-extreme-main",
+    "releaseId": "rel-junbujian-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "极致战功",
+    "title": "极致战功版 高满主城共存",
+    "sortOrder": 10,
+    "summary": "按君不见攻略图初录，主打战功和高满主城环境。"
+  },
+  {
+    "id": "grp-junbujian-chibi-balanced-main",
+    "releaseId": "rel-junbujian-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "均衡懒人",
+    "title": "均衡懒人版 高红主城共存",
+    "sortOrder": 11,
+    "summary": "按君不见攻略图初录，偏懒人和高红主城环境。"
+  },
+  {
+    "id": "grp-junbujian-chibi-low-red-main",
+    "releaseId": "rel-junbujian-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "低红白板",
+    "title": "主三强力版 低红白板",
+    "sortOrder": 12,
+    "summary": "按君不见攻略图初录，面向低红白板主力队。"
+  },
+  {
+    "id": "grp-junbujian-chibi-sub-teams",
+    "releaseId": "rel-junbujian-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "副队选择",
+    "title": "高满副三 / 白板低红副三",
+    "sortOrder": 13,
+    "summary": "按君不见攻略图初录，包含副队和可同时拉线选择。"
+  },
+  {
+    "id": "grp-chunchong-w12-high-red",
+    "releaseId": "rel-chunchong-w12-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "高满红六队",
+    "title": "高满红最强六队共存",
+    "sortOrder": 20,
+    "summary": "杯赛标配，图中建议正常使用 3+3 六队共存。"
+  },
+  {
+    "id": "grp-chunchong-w12-civilian",
+    "releaseId": "rel-chunchong-w12-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "平民六队",
+    "title": "平民胜率最高六队共存",
+    "sortOrder": 21,
+    "summary": "普区最强口径，面向平民或低红环境。"
+  },
+  {
+    "id": "grp-chunchong-w12-lazy",
+    "releaseId": "rel-chunchong-w12-chibi-2026-06-20",
+    "type": "coexistence",
+    "planName": "懒人七八队",
+    "title": "懒人七八队选择",
+    "sortOrder": 22,
+    "summary": "懒人送武勋队伍选择，按图中绿色分区初录。"
+  }
+]

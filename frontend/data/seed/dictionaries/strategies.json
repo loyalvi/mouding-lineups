@@ -1,0 +1,848 @@
+[
+  {
+    "id": "s15-mid-strategy-2a9a35b3",
+    "seasonId": "s15-mid",
+    "name": "八阵",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-4a3bc10d",
+    "seasonId": "s15-mid",
+    "name": "备战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-4300af81",
+    "seasonId": "s15-mid",
+    "name": "兵教/敌勇",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-a6978839",
+    "seasonId": "s15-mid",
+    "name": "兵令",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-3207adc9",
+    "seasonId": "s15-mid",
+    "name": "兵勇",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-528c7465",
+    "seasonId": "s15-mid",
+    "name": "大略",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-1a109894",
+    "seasonId": "s15-mid",
+    "name": "大破",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-8abadc49",
+    "seasonId": "s15-mid",
+    "name": "得势",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-492102a0",
+    "seasonId": "s15-mid",
+    "name": "敌谋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-755dab10",
+    "seasonId": "s15-mid",
+    "name": "敌勇",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-5a674829",
+    "seasonId": "s15-mid",
+    "name": "东观汉记",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-a1e4ab95",
+    "seasonId": "s15-mid",
+    "name": "东汉观记",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-ab0fb823",
+    "seasonId": "s15-mid",
+    "name": "笃行",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-fe84b2a7",
+    "seasonId": "s15-mid",
+    "name": "夺计",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-46ede456",
+    "seasonId": "s15-mid",
+    "name": "焚营",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-cbffbf66",
+    "seasonId": "s15-mid",
+    "name": "故勇",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-bd255f32",
+    "seasonId": "s15-mid",
+    "name": "鬼谋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-88e84b04",
+    "seasonId": "s15-mid",
+    "name": "汉将之略",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-661221eb",
+    "seasonId": "s15-mid",
+    "name": "汉女传",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-ea5d987c",
+    "seasonId": "s15-mid",
+    "name": "合谋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-0982bb2a",
+    "seasonId": "s15-mid",
+    "name": "互势",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-61571bbf",
+    "seasonId": "s15-mid",
+    "name": "机动",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-3819115e",
+    "seasonId": "s15-mid",
+    "name": "疾斗",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-25735694",
+    "seasonId": "s15-mid",
+    "name": "疾战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-d1fda750",
+    "seasonId": "s15-mid",
+    "name": "集气",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-082b55e2",
+    "seasonId": "s15-mid",
+    "name": "集气/分合",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-7fe812c5",
+    "seasonId": "s15-mid",
+    "name": "技艺",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-b50a1f7f",
+    "seasonId": "s15-mid",
+    "name": "兼资",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-49f52bdf",
+    "seasonId": "s15-mid",
+    "name": "金-八阵",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-4637ea0d",
+    "seasonId": "s15-mid",
+    "name": "金-保南",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-23b7a00a",
+    "seasonId": "s15-mid",
+    "name": "金-抱危",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-d5a3d27f",
+    "seasonId": "s15-mid",
+    "name": "金-东汉",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-0cc2215f",
+    "seasonId": "s15-mid",
+    "name": "金-焚营",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-58baf21f",
+    "seasonId": "s15-mid",
+    "name": "金-复汉",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-af134aa3",
+    "seasonId": "s15-mid",
+    "name": "金-汉将",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-6bd42040",
+    "seasonId": "s15-mid",
+    "name": "金-汉女",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-635bbaa9",
+    "seasonId": "s15-mid",
+    "name": "金-诫书",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-7c9b5a44",
+    "seasonId": "s15-mid",
+    "name": "金-九鼎",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-63ed0dca",
+    "seasonId": "s15-mid",
+    "name": "金-历战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-8fb1d6f8",
+    "seasonId": "s15-mid",
+    "name": "金-砺弦",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-08a4b51d",
+    "seasonId": "s15-mid",
+    "name": "金-隆中",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-26dc8b1a",
+    "seasonId": "s15-mid",
+    "name": "金-明吉",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-5a18430b",
+    "seasonId": "s15-mid",
+    "name": "金-墨翟",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-3a87cdd0",
+    "seasonId": "s15-mid",
+    "name": "金-奇战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-9f31cbdb",
+    "seasonId": "s15-mid",
+    "name": "金-权略",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-27e7b903",
+    "seasonId": "s15-mid",
+    "name": "金-仁义",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-2d8dd163",
+    "seasonId": "s15-mid",
+    "name": "金-神速",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-b3f9329b",
+    "seasonId": "s15-mid",
+    "name": "金-势连",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-9d150ec2",
+    "seasonId": "s15-mid",
+    "name": "金-粟血",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-2b81366d",
+    "seasonId": "s15-mid",
+    "name": "金-讨逆",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-0f77f978",
+    "seasonId": "s15-mid",
+    "name": "金-铁骑",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-fb0ba274",
+    "seasonId": "s15-mid",
+    "name": "金-同登",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-a86adf65",
+    "seasonId": "s15-mid",
+    "name": "金-王预",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-36ae6922",
+    "seasonId": "s15-mid",
+    "name": "金-巫医",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-4502c51f",
+    "seasonId": "s15-mid",
+    "name": "金-西疾",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-6e36b77b",
+    "seasonId": "s15-mid",
+    "name": "金-下卷",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-6f419a17",
+    "seasonId": "s15-mid",
+    "name": "金-新亭",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-c2655708",
+    "seasonId": "s15-mid",
+    "name": "金鼓",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-1dc90122",
+    "seasonId": "s15-mid",
+    "name": "金书",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-5ccb9a7d",
+    "seasonId": "s15-mid",
+    "name": "金书砺弦",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-9858d218",
+    "seasonId": "s15-mid",
+    "name": "金书下卷",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-8dff7c46",
+    "seasonId": "s15-mid",
+    "name": "金书折武",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-1e44e1b1",
+    "seasonId": "s15-mid",
+    "name": "九鼎丹经",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-e238e1d2",
+    "seasonId": "s15-mid",
+    "name": "久战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-7190cb7c",
+    "seasonId": "s15-mid",
+    "name": "历战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-c55863fb",
+    "seasonId": "s15-mid",
+    "name": "励心",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-04277f46",
+    "seasonId": "s15-mid",
+    "name": "砺弦",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-902417c8",
+    "seasonId": "s15-mid",
+    "name": "料敌",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-05d3212f",
+    "seasonId": "s15-mid",
+    "name": "隆中对",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-767fed49",
+    "seasonId": "s15-mid",
+    "name": "慢斗",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-878cd592",
+    "seasonId": "s15-mid",
+    "name": "慢战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-5d53f7b8",
+    "seasonId": "s15-mid",
+    "name": "墨翟天工",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-739689af",
+    "seasonId": "s15-mid",
+    "name": "奇计",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-8d14a479",
+    "seasonId": "s15-mid",
+    "name": "奇智",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-817b990d",
+    "seasonId": "s15-mid",
+    "name": "气临",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-5bf56965",
+    "seasonId": "s15-mid",
+    "name": "勤先",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-2907ccd8",
+    "seasonId": "s15-mid",
+    "name": "权略",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-b6e2ea08",
+    "seasonId": "s15-mid",
+    "name": "胜敏",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-caf520e3",
+    "seasonId": "s15-mid",
+    "name": "时利",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-43c50e33",
+    "seasonId": "s15-mid",
+    "name": "势连",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-788783bd",
+    "seasonId": "s15-mid",
+    "name": "速晋伐疏",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-2589cb4a",
+    "seasonId": "s15-mid",
+    "name": "粟血书",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-e7b5fe30",
+    "seasonId": "s15-mid",
+    "name": "讨逆全书",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-dc6b9ed9",
+    "seasonId": "s15-mid",
+    "name": "突斗",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-7e59fac5",
+    "seasonId": "s15-mid",
+    "name": "挽危",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-4db986d3",
+    "seasonId": "s15-mid",
+    "name": "文武",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-8c806cad",
+    "seasonId": "s15-mid",
+    "name": "武锋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-767c9e94",
+    "seasonId": "s15-mid",
+    "name": "武烈",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-36f880d9",
+    "seasonId": "s15-mid",
+    "name": "先勇",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-58f00929",
+    "seasonId": "s15-mid",
+    "name": "宣智",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-cf9febbc",
+    "seasonId": "s15-mid",
+    "name": "宣智/敌勇",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-ba500adc",
+    "seasonId": "s15-mid",
+    "name": "御战",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-93fb1627",
+    "seasonId": "s15-mid",
+    "name": "侦视",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  },
+  {
+    "id": "s15-mid-strategy-8c1d9c85",
+    "seasonId": "s15-mid",
+    "name": "政谋",
+    "aliases": [],
+    "category": "placeholder",
+    "icon": null,
+    "note": "从首批阵容 seed 自动抽取的占位条目，待图鉴数据补全。"
+  }
+]

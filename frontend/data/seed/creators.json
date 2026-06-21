@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mojing-laobiao",
+    "name": "墨镜老表",
+    "displayName": "墨镜老表",
+    "platform": "unknown",
+    "profileUrl": null,
+    "note": "首批数据来自本地参考图识别，主页链接待补。"
+  },
+  {
+    "id": "junbujian",
+    "name": "君不见",
+    "displayName": "君不见",
+    "platform": "unknown",
+    "profileUrl": null,
+    "note": "数据来自本地攻略图识别，主页链接待补。"
+  },
+  {
+    "id": "chunchong-sanmou",
+    "name": "春虫虫玩三谋",
+    "displayName": "春虫虫玩三谋",
+    "platform": "unknown",
+    "profileUrl": null,
+    "note": "数据来自本地攻略图识别，主页链接待补。"
+  }
+]

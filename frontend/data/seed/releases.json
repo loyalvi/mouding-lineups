@@ -1,0 +1,35 @@
+[
+  {
+    "id": "rel-mojing-laobiao-s15-mid-image",
+    "creatorId": "mojing-laobiao",
+    "seasonId": "s15-mid",
+    "sourceId": "src-mojing-laobiao-s15-mid-image",
+    "versionLabel": "S15 中期",
+    "publishedAt": null,
+    "collectedAt": "2026-06-20",
+    "title": "墨镜老表 S15 中期共存阵容",
+    "summary": "包含四队共存 A 方案、四队共存 B 方案、特攻三队共存。"
+  },
+  {
+    "id": "rel-junbujian-chibi-2026-06-20",
+    "creatorId": "junbujian",
+    "seasonId": "s15-mid",
+    "sourceId": "src-junbujian-chibi-2026-06-20-image",
+    "versionLabel": "赤壁惊涛前中期",
+    "publishedAt": "2026-06-20",
+    "collectedAt": "2026-06-21",
+    "title": "君不见 赤壁惊涛前中期 3+3 共存",
+    "summary": "包含极致战功、高满主城、均衡懒人、主三强力和副队选择等分区。"
+  },
+  {
+    "id": "rel-chunchong-w12-chibi-2026-06-20",
+    "creatorId": "chunchong-sanmou",
+    "seasonId": "s15-mid",
+    "sourceId": "src-chunchong-w12-chibi-2026-06-20-image",
+    "versionLabel": "W12 赤壁惊涛",
+    "publishedAt": "2026-06-20",
+    "collectedAt": "2026-06-21",
+    "title": "春虫虫玩三谋 W12赤壁惊涛八队共存",
+    "summary": "包含高满红最强六队、平民胜率最高六队和懒人七八队选择。"
+  }
+]

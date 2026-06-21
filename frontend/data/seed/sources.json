@@ -1,0 +1,35 @@
+[
+  {
+    "id": "src-mojing-laobiao-s15-mid-image",
+    "creatorId": "mojing-laobiao",
+    "type": "image",
+    "title": "S15中期四队共存 A/B 方案、特攻三队共存",
+    "sourceUrl": null,
+    "imagePath": "docs/line-pic/32ae6ba5d34e466ce68ffa52cab40e11431086347.png",
+    "capturedAt": "2026-06-20",
+    "extractionMethod": "vision-crop-manual-review",
+    "note": "从本地图像切片识别录入；原始发布日期和原始链接待补。"
+  },
+  {
+    "id": "src-junbujian-chibi-2026-06-20-image",
+    "creatorId": "junbujian",
+    "type": "image",
+    "title": "三谋年度剧本《赤壁惊涛》前中期 3+3 共存",
+    "sourceUrl": null,
+    "imagePath": "docs/line-pic/c266ae609017ed2ec4cbcd64c50860b5352253308.png",
+    "capturedAt": "2026-06-21",
+    "extractionMethod": "vision-manual-draft",
+    "note": "从本地攻略图目视初录；图片细字较密，部分韬略、装备和备注保留待复核。"
+  },
+  {
+    "id": "src-chunchong-w12-chibi-2026-06-20-image",
+    "creatorId": "chunchong-sanmou",
+    "type": "image",
+    "title": "W12赤壁惊涛八队共存方案",
+    "sourceUrl": null,
+    "imagePath": "docs/line-pic/fdb0a977d175e7cdba9a9da7d0d20353396559590.png",
+    "capturedAt": "2026-06-21",
+    "extractionMethod": "vision-manual-draft",
+    "note": "从本地攻略图目视初录；原始链接待补。"
+  }
+]
