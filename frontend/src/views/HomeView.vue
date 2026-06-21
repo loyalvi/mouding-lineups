@@ -57,7 +57,7 @@ watch(
       return
     }
 
-    if (route.name === 'home') {
+    if (route.name === 'teams') {
       store.filters.creatorId = 'all'
       store.filters.releaseId = 'all'
     }
@@ -80,7 +80,7 @@ const summary = computed(() => ({
           <el-button :icon="Expand" circle aria-label="展开筛选" @click="isFilterCollapsed = false" />
           <div>
             <span>三国：谋定天下</span>
-            <strong>阵容库</strong>
+            <strong>共存队伍</strong>
           </div>
         </div>
 
@@ -104,7 +104,7 @@ const summary = computed(() => ({
         <div class="brand-block">
           <div>
             <span>三国：谋定天下</span>
-            <h1>阵容库</h1>
+            <h1>共存队伍</h1>
           </div>
           <el-button :icon="Fold" circle aria-label="收起筛选" @click="isFilterCollapsed = true" />
         </div>
@@ -160,8 +160,8 @@ const summary = computed(() => ({
     <section class="content-panel">
       <header class="overview-bar">
         <div>
-          <p>墨镜老表 / S15 中期</p>
-          <h2>静态阵容总览</h2>
+          <p>三国：谋定天下</p>
+          <h2>共存队伍总览</h2>
         </div>
         <dl>
           <div>

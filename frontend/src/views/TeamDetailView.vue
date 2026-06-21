@@ -24,7 +24,7 @@ const team = computed(() => {
 
 <template>
   <main class="detail-shell">
-    <RouterLink class="back-link" to="/">
+    <RouterLink class="back-link" :to="{ name: 'teams' }">
       <el-icon><ArrowLeft /></el-icon>
       返回列表
     </RouterLink>
